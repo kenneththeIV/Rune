@@ -1,0 +1,78 @@
+# =============================================================================
+# LNG netback tool: every ASSUMPTION lives in this file.
+# Nothing below is market data. Change a number, rerun `python -m lng_netback`,
+# and all tables and charts update. Data sources are listed at the bottom.
+# =============================================================================
+
+assumptions:
+  # --- Liquefaction (tolling) fee, $/MMBtu ---------------------------------
+  # Source: fixed fees in Cheniere's publicly filed SPAs (SEC 10-K): about
+  # $2.25-3.00 at Sabine Pass and $3.50 at Corpus Christi. Newer projects have
+  # signed lower. 2.50 is a mid-range pick. For a contracted offtaker the fee is
+  # sunk; set it to 0 to see short-run (lift or cancel) economics.
+  liquefaction_fee_usd_mmbtu: 2.50
+
+  # --- Feedgas multiplier on Henry Hub --------------------------------------
+  # Source: the same Cheniere SPAs price feedgas at 115% of Henry Hub. The 15%
+  # covers gas burned in liquefaction plus pipeline transport to the plant.
+  henry_hub_multiplier: 1.15
+
+  # --- Boil-off, fraction of cargo lost per day at sea -----------------------
+  # Source: industry rule of thumb. Published boil-off rates run from roughly
+  # 0.07%/day (modern two-stroke ships) to 0.15%/day (older steam ships).
+  # 0.10%/day is a middle value. Simplification: on a real voyage boil-off is
+  # burned as fuel, so it partly offsets bunker cost; here it is a pure loss.
+  boil_off_rate_per_day: 0.0010
+
+  # --- Shipping, per destination region --------------------------------------
+  # shipping_usd_mmbtu: all-in freight per MMBtu loaded. AUTHOR'S ESTIMATE, not
+  #   a published freight assessment (those are paid products). Rough build:
+  #   round-trip days x ~$70k/day charter, plus fuel, port and canal costs,
+  #   divided by a ~3.7 million MMBtu cargo (174,000 m3 ship).
+  #   Spot charter rates have ranged from under $20k to over $300k/day, so this
+  #   is the first number to stress.
+  # voyage_days: laden days one way from the US Gulf at ~17 knots. Approximate
+  #   sea distances: ~4,900 nm to Rotterdam, ~9,200 nm to Tokyo Bay via Panama.
+  #   Via the Cape of Good Hope Asia is ~15,500 nm (~38 days); use that when
+  #   Panama is congested.
+  shipping:
+    Europe:
+      shipping_usd_mmbtu: 0.80
+      voyage_days: 12
+    Asia:
+      shipping_usd_mmbtu: 1.90
+      voyage_days: 23
+
+analysis:
+  start_month: "2016-02"   # first Lower-48 LNG cargo (Sabine Pass, Feb 2016)
+  top_terminals: 7         # terminals shown individually; the rest fold into "Other"
+
+# Which benchmark stands in for the delivered price in each region.
+# Both columns come from the World Bank Pink Sheet (see README for caveats:
+# the Japan series is a customs import average, NOT the JKM spot marker).
+benchmarks:
+  Europe: ttf
+  Asia: japan_lng
+
+# Destination country -> region. Countries not listed fall into "Other".
+# Turkiye is grouped with Europe, as DOE does.
+regions:
+  Europe: [Belgium, Croatia, Finland, France, Germany, Greece, Italy, Lithuania,
+           Malta, Netherlands, Poland, Portugal, Spain, Turkiye, Turkey,
+           United Kingdom]
+  Asia: [Bangladesh, China, India, Indonesia, Japan, Malaysia, Pakistan,
+         Philippines, Singapore, South Korea, Taiwan, Thailand, Vietnam]
+  Latin America & Caribbean: [Argentina, Bahamas, Barbados, Brazil, Chile,
+                              Colombia, Dominican Republic, El Salvador,
+                              Honduras, Jamaica, Mexico, Panama]
+  Middle East & Africa: [Bahrain, Egypt, Israel, Jordan, Kuwait, Mauritania,
+                         Senegal, United Arab Emirates]
+
+# --- Data sources (not assumptions) ------------------------------------------
+sources:
+  # DOE renames its spreadsheets every month, so the loader reads these listing
+  # pages and picks the newest matching link. {year} is filled in automatically.
+  doe_listing_page: "https://www.energy.gov/hgeo/articles/natural-gas-imports-and-exports-monthly-{year}"
+  worldbank_listing_page: "https://www.worldbank.org/en/research/commodity-markets"
+  eia_api_url: "https://api.eia.gov/v2/natural-gas/pri/fut/data/"
+  eia_series: RNGWHHD      # Henry Hub spot, monthly average, $/MMBtu

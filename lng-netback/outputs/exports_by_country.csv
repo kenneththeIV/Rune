@@ -1,0 +1,2532 @@
+month,country,volume_mmcf,price_usd_mmbtu,region
+2016-02-01,Brazil,1993.11,3.35,Latin America & Caribbean
+2016-03-01,Brazil,3270.36,3.6199999999999997,Latin America & Caribbean
+2016-03-01,India,2843.57,3.77,Asia
+2016-03-01,United Arab Emirates,3391.07,3.95,Middle East & Africa
+2016-04-01,Argentina,6310.02,3.9799999999999995,Latin America & Caribbean
+2016-04-01,Portugal,3700.09,3.41,Europe
+2016-05-01,Chile,6230.22,4.54,Latin America & Caribbean
+2016-05-01,Kuwait,3609.59,3.1200000000000006,Middle East & Africa
+2016-06-01,Argentina,8160.59,4.51,Latin America & Caribbean
+2016-06-01,Chile,4643.13,4.51,Latin America & Caribbean
+2016-06-01,India,3617.01,4.51,Asia
+2016-07-01,Chile,6073.83,5.6,Latin America & Caribbean
+2016-07-01,China,3132.12,5.6,Asia
+2016-07-01,Jordan,3566.5,5.6,Middle East & Africa
+2016-07-01,Spain,2930.43,4.51,Europe
+2016-08-01,Argentina,2190.41,4.32,Latin America & Caribbean
+2016-08-01,Brazil,3932.91,5.01,Latin America & Caribbean
+2016-08-01,Chile,9517.58,5.32,Latin America & Caribbean
+2016-08-01,Dominican Republic,2944.98,5.2,Latin America & Caribbean
+2016-08-01,India,3701.18,4.74,Asia
+2016-08-01,Mexico,3686.27,4.23,Latin America & Caribbean
+2016-09-01,India,3638.87,4.73,Asia
+2016-09-01,Jordan,3361.69,5.53,Middle East & Africa
+2016-09-01,Kuwait,3458.2,5.32,Middle East & Africa
+2016-09-01,Mexico,3315.01,5.53,Latin America & Caribbean
+2016-09-01,Turkiye,2941.28,3.28,Europe
+2016-10-01,Jordan,2941.92,3.4,Middle East & Africa
+2016-11-01,Chile,2940.47,5.43,Latin America & Caribbean
+2016-11-01,China,7341.17,3.18,Asia
+2016-11-01,India,3114.78,5.430000000000001,Asia
+2016-11-01,Italy,3328.2,6.07,Europe
+2016-11-01,Mexico,13299.76,4.64,Latin America & Caribbean
+2016-11-01,Turkiye,2885.56,3.18,Europe
+2016-12-01,China,6747.35,4.46,Asia
+2016-12-01,Egypt,3606.16,6.21,Middle East & Africa
+2016-12-01,Japan,11137.26,3.7200000000000006,Asia
+2016-12-01,Mexico,7168.78,4.14,Latin America & Caribbean
+2016-12-01,South Korea,10166.1,5.44,Asia
+2016-12-01,Turkiye,2935.64,3.72,Europe
+2017-01-01,China,3391.09,4.52,Asia
+2017-01-01,India,3622.57,4.52,Asia
+2017-01-01,Japan,10532.64,6.3999999999999995,Asia
+2017-01-01,Jordan,5367.63,6.16,Middle East & Africa
+2017-01-01,Malta,867.35,4.52,Europe
+2017-01-01,Mexico,14009.51,6.87,Latin America & Caribbean
+2017-01-01,Portugal,3442.36,7.01,Europe
+2017-01-01,Spain,10002.08,6.04,Europe
+2017-02-01,Chile,2950.19,6.9,Latin America & Caribbean
+2017-02-01,China,10338.05,4.73,Asia
+2017-02-01,India,3399.24,3.9,Asia
+2017-02-01,Japan,3705.04,6.9,Asia
+2017-02-01,Jordan,2944.82,3.9,Middle East & Africa
+2017-02-01,Kuwait,3378.11,5.29,Middle East & Africa
+2017-02-01,Mexico,14407.18,6.15,Latin America & Caribbean
+2017-02-01,Portugal,1691.6,6.900000000000001,Europe
+2017-02-01,Spain,1765.66,6.9,Europe
+2017-02-01,Turkiye,7402.36,6.64,Europe
+2017-03-01,Chile,2951.1,6.02,Latin America & Caribbean
+2017-03-01,Dominican Republic,2933.79,5.37,Latin America & Caribbean
+2017-03-01,Jordan,6655.07,4.25,Middle East & Africa
+2017-03-01,Kuwait,3360.17,3.02,Middle East & Africa
+2017-03-01,Mexico,10727.82,5.05,Latin America & Caribbean
+2017-03-01,Pakistan,3165.93,3.02,Asia
+2017-03-01,South Korea,7041.52,3.67,Asia
+2017-03-01,Thailand,3112.64,3.02,Asia
+2017-03-01,Turkiye,3520.91,4.42,Europe
+2017-04-01,Argentina,10135.03,4.63,Latin America & Caribbean
+2017-04-01,Chile,5894.26,6.4,Latin America & Caribbean
+2017-04-01,Japan,7398.46,6.65,Asia
+2017-04-01,Kuwait,6784.1,4.03,Middle East & Africa
+2017-04-01,Mexico,13730.36,4.15,Latin America & Caribbean
+2017-04-01,South Korea,3295.1,6.14,Asia
+2017-04-01,United Arab Emirates,3346.53,3.65,Middle East & Africa
+2017-05-01,Argentina,3191.69,4.59,Latin America & Caribbean
+2017-05-01,Brazil,3675.76,4.45,Latin America & Caribbean
+2017-05-01,China,3514.07,4.44,Asia
+2017-05-01,Japan,3667.11,6.61,Asia
+2017-05-01,Jordan,3452.87,3.61,Middle East & Africa
+2017-05-01,Kuwait,3280.95,4.58,Middle East & Africa
+2017-05-01,Mexico,10023.45,4.49,Latin America & Caribbean
+2017-05-01,Netherlands,3041.58,6.1,Europe
+2017-05-01,Poland,3439.98,4.1,Europe
+2017-05-01,Portugal,3625.23,6.1,Europe
+2017-05-01,South Korea,6817.76,4.69,Asia
+2017-05-01,Taiwan,2948.91,4.26,Asia
+2017-05-01,United Arab Emirates,10061.58,3.74,Middle East & Africa
+2017-06-01,Argentina,2949.37,3.72,Latin America & Caribbean
+2017-06-01,Chile,3656.92,6.21,Latin America & Caribbean
+2017-06-01,India,3412.88,4.49,Asia
+2017-06-01,Italy,3120.22,4.21,Europe
+2017-06-01,Japan,3683.24,6.72,Asia
+2017-06-01,Mexico,24762.85,4.23,Latin America & Caribbean
+2017-06-01,South Korea,7431.23,3.72,Asia
+2017-06-01,United Kingdom,3410.24,3.72,Europe
+2017-07-01,Brazil,3641.64,4.07,Latin America & Caribbean
+2017-07-01,Chile,3255.59,3.53,Latin America & Caribbean
+2017-07-01,China,7218.49,3.53,Asia
+2017-07-01,Egypt,3464.13,6.019999999999999,Middle East & Africa
+2017-07-01,Kuwait,3409.79,4.33,Middle East & Africa
+2017-07-01,Mexico,14431.98,4.01,Latin America & Caribbean
+2017-07-01,Portugal,3662.24,6.019999999999999,Europe
+2017-07-01,South Korea,14238.07,3.5299999999999994,Asia
+2017-07-01,Spain,216.63,6.02,Europe
+2017-08-01,Egypt,3317.28,3.41,Middle East & Africa
+2017-08-01,Italy,3372.37,3.41,Europe
+2017-08-01,Japan,3613.52,5.9,Asia
+2017-08-01,Jordan,7393.44,3.41,Middle East & Africa
+2017-08-01,Lithuania,3430.58,3.9700000000000006,Europe
+2017-08-01,Mexico,6860.46,3.41,Latin America & Caribbean
+2017-08-01,Portugal,3399.43,4.21,Europe
+2017-08-01,South Korea,10319.72,3.45,Asia
+2017-08-01,Spain,3711.76,3.41,Europe
+2017-09-01,Brazil,3363.82,3.41,Latin America & Caribbean
+2017-09-01,China,10056.1,3.8300000000000005,Asia
+2017-09-01,Dominican Republic,2922.21,3.41,Latin America & Caribbean
+2017-09-01,Lithuania,3413.72,3.41,Europe
+2017-09-01,Mexico,10285.7,3.8300000000000005,Latin America & Caribbean
+2017-09-01,South Korea,17514.41,3.89,Asia
+2017-09-01,Spain,3665.7,3.41,Europe
+2017-09-01,Turkiye,3443.36,3.41,Europe
+2017-10-01,Brazil,6966.66,3.98,Latin America & Caribbean
+2017-10-01,Chile,3675.33,3.42,Latin America & Caribbean
+2017-10-01,China,24587.75,3.42,Asia
+2017-10-01,Japan,6724.81,3.42,Asia
+2017-10-01,Jordan,3372.58,5.24,Middle East & Africa
+2017-10-01,Mexico,6686.39,5.33,Latin America & Caribbean
+2017-10-01,South Korea,21576.81,3.9899999999999998,Asia
+2017-10-01,Spain,2980.27,3.42,Europe
+2017-10-01,Taiwan,3120.59,3.4200000000000004,Asia
+2017-11-01,China,20871.19,4.42,Asia
+2017-11-01,Dominican Republic,2834.72,3.17,Latin America & Caribbean
+2017-11-01,India,7057.44,4.24,Asia
+2017-11-01,Mexico,10760.17,4.66,Latin America & Caribbean
+2017-11-01,Portugal,3701.86,3.1700000000000004,Europe
+2017-11-01,South Korea,21141.03,4.43,Asia
+2017-11-01,Spain,3616.67,3.17,Europe
+2017-11-01,Taiwan,2934.02,6.16,Asia
+2017-11-01,Turkiye,7075.54,3.83,Europe
+2017-12-01,Chile,3362.3,3.54,Latin America & Caribbean
+2017-12-01,China,23433.12,4.68,Asia
+2017-12-01,India,3427.01,6.54,Asia
+2017-12-01,Japan,13893.47,5.64,Asia
+2017-12-01,Jordan,7135.07,3.54,Middle East & Africa
+2017-12-01,Mexico,3635.4,3.54,Latin America & Caribbean
+2017-12-01,South Korea,20809.8,4.04,Asia
+2017-12-01,Spain,3369.95,5.51,Europe
+2017-12-01,Turkiye,3412.67,3.54,Europe
+2018-01-01,Chile,2938.44,3.15,Latin America & Caribbean
+2018-01-01,China,13584.43,4.66,Asia
+2018-01-01,Egypt,6553.76,3.15,Middle East & Africa
+2018-01-01,India,3596.04,3.15,Asia
+2018-01-01,Japan,3614.92,3.15,Asia
+2018-01-01,Mexico,10431.47,4.27,Latin America & Caribbean
+2018-01-01,Pakistan,3368.03,3.15,Asia
+2018-01-01,Portugal,3247.45,3.15,Europe
+2018-01-01,South Korea,21285.92,5.11,Asia
+2018-01-01,Turkiye,3713.52,3.15,Europe
+2018-02-01,Chile,3248.78,4.18,Latin America & Caribbean
+2018-02-01,China,6749.69,5.71,Asia
+2018-02-01,Japan,7098.94,7.18,Asia
+2018-02-01,Jordan,3300.28,4.18,Middle East & Africa
+2018-02-01,Mexico,14776.93,4.67,Latin America & Caribbean
+2018-02-01,South Korea,28321.97,5.63,Asia
+2018-02-01,Taiwan,6805.75,5.67,Asia
+2018-02-01,Turkiye,3278.77,4.18,Europe
+2018-03-01,Argentina,3332.51,6.04,Latin America & Caribbean
+2018-03-01,Brazil,3271.95,7.18,Latin America & Caribbean
+2018-03-01,Chile,6994.07,3.03,Latin America & Caribbean
+2018-03-01,China,10738.53,4.04,Asia
+2018-03-01,Dominican Republic,1820.57,3.03,Latin America & Caribbean
+2018-03-01,India,10833.89,5.03,Asia
+2018-03-01,Jordan,3694.17,3.03,Middle East & Africa
+2018-03-01,Mexico,28876.6,4.15,Latin America & Caribbean
+2018-03-01,Pakistan,3107.51,6.04,Asia
+2018-03-01,Panama,1441.6,3.0300000000000002,Latin America & Caribbean
+2018-03-01,South Korea,11079.17,3.03,Asia
+2018-03-01,United Kingdom,6266.74,5.669999999999999,Europe
+2018-04-01,Argentina,5217.29,5.35,Latin America & Caribbean
+2018-04-01,Brazil,3255.43,6.09,Latin America & Caribbean
+2018-04-01,Chile,4986.96,4.59,Latin America & Caribbean
+2018-04-01,China,17509.36,3.53,Asia
+2018-04-01,Colombia,1599.39,3.09,Latin America & Caribbean
+2018-04-01,India,3253.99,6.089999999999999,Asia
+2018-04-01,Japan,10967.11,4.77,Asia
+2018-04-01,Jordan,3293.28,6.38,Middle East & Africa
+2018-04-01,Mexico,11074.27,3.84,Latin America & Caribbean
+2018-04-01,Netherlands,3252.6,6.09,Europe
+2018-04-01,Pakistan,3257.81,6.090000000000001,Asia
+2018-04-01,South Korea,17996.07,3.52,Asia
+2018-05-01,Argentina,5391.64,4.42,Latin America & Caribbean
+2018-05-01,Brazil,1152.62,6.24,Latin America & Caribbean
+2018-05-01,China,10416.14,4.14,Asia
+2018-05-01,Dominican Republic,1022.75,6.54,Latin America & Caribbean
+2018-05-01,India,7118.1,3.24,Asia
+2018-05-01,Israel,3270.28,6.24,Middle East & Africa
+2018-05-01,Japan,12782.12,6.84,Asia
+2018-05-01,Jordan,10571.63,3.24,Middle East & Africa
+2018-05-01,Kuwait,6495.83,6.509999999999999,Middle East & Africa
+2018-05-01,Mexico,13511.67,5.26,Latin America & Caribbean
+2018-05-01,Pakistan,3222.2,6.38,Asia
+2018-05-01,Panama,2076.78,6.54,Latin America & Caribbean
+2018-05-01,South Korea,17735.35,3.7,Asia
+2018-06-01,Chile,5864.65,3.31,Latin America & Caribbean
+2018-06-01,China,2925.67,6.31,Asia
+2018-06-01,Colombia,1113.32,3.31,Latin America & Caribbean
+2018-06-01,India,6716.7,3.3099999999999996,Asia
+2018-06-01,Japan,9820.3,6.11,Asia
+2018-06-01,Jordan,3201.1,6.59,Middle East & Africa
+2018-06-01,Mexico,26591.45,4.41,Latin America & Caribbean
+2018-06-01,South Korea,13993.68,3.31,Asia
+2018-06-01,Taiwan,3267.83,6.31,Asia
+2018-07-01,Argentina,2939.06,6.65,Latin America & Caribbean
+2018-07-01,Brazil,12539.82,5.67,Latin America & Caribbean
+2018-07-01,Chile,6525.38,6.52,Latin America & Caribbean
+2018-07-01,China,10643.74,3.4,Asia
+2018-07-01,Colombia,1520.84,6.45,Latin America & Caribbean
+2018-07-01,India,5918.06,6.58,Asia
+2018-07-01,Japan,13438.47,6.6,Asia
+2018-07-01,Malta,2926.99,6.449999999999999,Europe
+2018-07-01,Mexico,21236.57,3.91,Latin America & Caribbean
+2018-07-01,South Korea,14039.86,3.45,Asia
+2018-07-01,Spain,3229.57,6.45,Europe
+2018-07-01,Taiwan,3233.84,6.449999999999999,Asia
+2018-08-01,Argentina,10679.0,6.36,Latin America & Caribbean
+2018-08-01,Brazil,15425.22,5.58,Latin America & Caribbean
+2018-08-01,China,3587.74,3.25,Asia
+2018-08-01,Colombia,867.39,6.25,Latin America & Caribbean
+2018-08-01,Dominican Republic,2991.74,3.25,Latin America & Caribbean
+2018-08-01,Japan,10285.85,7.94,Asia
+2018-08-01,Jordan,3677.21,3.25,Middle East & Africa
+2018-08-01,Kuwait,3484.86,6.25,Middle East & Africa
+2018-08-01,Mexico,20707.58,4.85,Latin America & Caribbean
+2018-08-01,Portugal,2296.39,6.68,Europe
+2018-08-01,South Korea,17466.83,3.25,Asia
+2018-09-01,Chile,3675.09,3.33,Latin America & Caribbean
+2018-09-01,India,5910.16,4.58,Asia
+2018-09-01,Italy,6467.66,4.8,Europe
+2018-09-01,Japan,16697.55,6.86,Asia
+2018-09-01,Mexico,10559.37,4.24,Latin America & Caribbean
+2018-09-01,Netherlands,2914.68,6.33,Europe
+2018-09-01,Portugal,3670.37,3.33,Europe
+2018-09-01,South Korea,24178.53,3.71,Asia
+2018-09-01,United Arab Emirates,3637.85,3.33,Middle East & Africa
+2018-09-01,United Kingdom,3623.62,3.33,Europe
+2018-10-01,China,7269.33,3.47,Asia
+2018-10-01,France,4846.37,6.47,Europe
+2018-10-01,India,7130.56,5.03,Asia
+2018-10-01,Italy,4784.99,6.47,Europe
+2018-10-01,Japan,3016.69,7.61,Asia
+2018-10-01,Jordan,3666.46,3.47,Middle East & Africa
+2018-10-01,Mexico,7076.23,5.03,Latin America & Caribbean
+2018-10-01,Netherlands,3071.44,6.47,Europe
+2018-10-01,South Korea,34923.25,4.35,Asia
+2018-10-01,Spain,3550.81,3.33,Europe
+2018-10-01,Turkiye,3280.5,3.47,Europe
+2018-10-01,United Kingdom,7212.84,4.94,Europe
+2018-11-01,Chile,3675.93,3.47,Latin America & Caribbean
+2018-11-01,China,3451.17,6.66,Asia
+2018-11-01,France,9991.39,6.75,Europe
+2018-11-01,Jamaica,1303.3,6.659999999999999,Latin America & Caribbean
+2018-11-01,Japan,23835.27,6.1,Asia
+2018-11-01,Jordan,7390.37,3.66,Middle East & Africa
+2018-11-01,Mexico,6793.99,6.660000000000001,Latin America & Caribbean
+2018-11-01,Netherlands,2949.06,6.569999999999999,Europe
+2018-11-01,Poland,3230.6,6.85,Europe
+2018-11-01,South Korea,17635.28,3.66,Asia
+2018-11-01,Spain,3529.42,3.66,Europe
+2018-11-01,Turkiye,2956.25,6.66,Europe
+2018-11-01,United Kingdom,20694.74,5.44,Europe
+2018-12-01,Chile,3276.24,5.42,Latin America & Caribbean
+2018-12-01,China,3597.52,5.42,Asia
+2018-12-01,France,3452.98,7.19,Europe
+2018-12-01,Greece,3721.51,7.33,Europe
+2018-12-01,India,7156.3,6.400000000000001,Asia
+2018-12-01,Italy,6137.24,7.499999999999999,Europe
+2018-12-01,Japan,13976.75,8.11,Asia
+2018-12-01,Mexico,10610.36,4.85,Latin America & Caribbean
+2018-12-01,Panama,3268.02,5.42,Latin America & Caribbean
+2018-12-01,Portugal,3298.18,8.46,Europe
+2018-12-01,Singapore,3678.63,5.420000000000001,Asia
+2018-12-01,South Korea,33566.99,6.49,Asia
+2018-12-01,Taiwan,3423.47,7.21,Asia
+2018-12-01,Turkiye,9976.13,6.39,Europe
+2018-12-01,United Kingdom,13499.11,6.61,Europe
+2019-01-01,China,3387.24,7.19,Asia
+2019-01-01,Colombia,2933.97,4.19,Latin America & Caribbean
+2019-01-01,France,7303.29,3.7899999999999996,Europe
+2019-01-01,India,7030.18,6.35,Asia
+2019-01-01,Italy,10502.03,5.77,Europe
+2019-01-01,Japan,17494.92,7.09,Asia
+2019-01-01,Mexico,14309.81,4.45,Latin America & Caribbean
+2019-01-01,Poland,9762.24,6.74,Europe
+2019-01-01,Portugal,10288.92,6.15,Europe
+2019-01-01,South Korea,16980.57,4.45,Asia
+2019-01-01,Spain,6630.63,7.81,Europe
+2019-01-01,Turkiye,9829.31,5.13,Europe
+2019-01-01,United Kingdom,10372.59,5.2,Europe
+2019-02-01,Brazil,3233.86,6.39,Latin America & Caribbean
+2019-02-01,Chile,2933.28,4.19,Latin America & Caribbean
+2019-02-01,China,3463.55,4.78,Asia
+2019-02-01,Dominican Republic,2941.55,3.39,Latin America & Caribbean
+2019-02-01,Greece,3393.88,6.58,Europe
+2019-02-01,India,6989.35,5.32,Asia
+2019-02-01,Italy,3453.9,4.54,Europe
+2019-02-01,Japan,10320.32,7.680000000000001,Asia
+2019-02-01,Jordan,3694.8,3.39,Middle East & Africa
+2019-02-01,Mexico,6680.7,4.87,Latin America & Caribbean
+2019-02-01,Netherlands,3389.59,3.67,Europe
+2019-02-01,Pakistan,3365.11,3.39,Asia
+2019-02-01,Panama,3269.36,6.58,Latin America & Caribbean
+2019-02-01,Portugal,3719.79,3.82,Europe
+2019-02-01,Singapore,7248.73,3.39,Asia
+2019-02-01,South Korea,17750.21,3.97,Asia
+2019-02-01,Spain,6747.57,4.859999999999999,Europe
+2019-02-01,Turkiye,6482.65,6.39,Europe
+2019-02-01,United Kingdom,3710.72,3.39,Europe
+2019-03-01,Belgium,3390.31,6.469999999999999,Europe
+2019-03-01,Brazil,3283.4,3.28,Latin America & Caribbean
+2019-03-01,Chile,10004.75,3.2799999999999994,Latin America & Caribbean
+2019-03-01,Colombia,2935.22,3.28,Latin America & Caribbean
+2019-03-01,France,20853.11,5.05,Europe
+2019-03-01,India,7445.96,3.54,Asia
+2019-03-01,Italy,6684.13,5.01,Europe
+2019-03-01,Jamaica,2320.49,6.28,Latin America & Caribbean
+2019-03-01,Japan,7142.79,7.7,Asia
+2019-03-01,Mexico,7037.65,3.28,Latin America & Caribbean
+2019-03-01,Netherlands,10451.53,5.1,Europe
+2019-03-01,Pakistan,3282.38,6.389999999999999,Asia
+2019-03-01,Panama,3191.45,7.82,Latin America & Caribbean
+2019-03-01,Poland,3700.89,3.28,Europe
+2019-03-01,Singapore,6631.3,5.64,Asia
+2019-03-01,South Korea,18013.46,3.28,Asia
+2019-03-01,Spain,10677.66,4.7,Europe
+2019-03-01,United Kingdom,3669.29,4.96,Europe
+2019-04-01,Argentina,4369.37,5.3,Latin America & Caribbean
+2019-04-01,Brazil,1201.33,6.37,Latin America & Caribbean
+2019-04-01,Chile,9429.29,4.05,Latin America & Caribbean
+2019-04-01,France,17092.31,4.1,Europe
+2019-04-01,India,6742.16,3.35,Asia
+2019-04-01,Japan,14010.27,6.19,Asia
+2019-04-01,Jordan,3621.76,3.12,Middle East & Africa
+2019-04-01,Malta,412.82,3.62,Europe
+2019-04-01,Mexico,10406.0,4.49,Latin America & Caribbean
+2019-04-01,Netherlands,13010.27,4.72,Europe
+2019-04-01,Poland,3413.7,7.489999999999999,Europe
+2019-04-01,Portugal,3489.4,3.52,Europe
+2019-04-01,Singapore,320.34,6.12,Asia
+2019-04-01,South Korea,12999.91,4.56,Asia
+2019-04-01,Spain,10138.75,4.62,Europe
+2019-04-01,Taiwan,6348.83,4.07,Asia
+2019-04-01,Turkiye,2968.78,3.62,Europe
+2019-04-01,United Arab Emirates,6787.36,3.12,Middle East & Africa
+2019-05-01,Argentina,8737.48,4.83,Latin America & Caribbean
+2019-05-01,Brazil,4904.6,5.57,Latin America & Caribbean
+2019-05-01,Chile,6188.07,2.9499999999999997,Latin America & Caribbean
+2019-05-01,France,6621.16,6.0,Europe
+2019-05-01,Greece,3496.97,3.82,Europe
+2019-05-01,India,13941.82,3.96,Asia
+2019-05-01,Italy,6559.53,4.24,Europe
+2019-05-01,Jamaica,2890.46,2.9499999999999997,Latin America & Caribbean
+2019-05-01,Japan,7149.11,7.64,Asia
+2019-05-01,Jordan,7332.01,2.95,Middle East & Africa
+2019-05-01,Kuwait,3502.01,3.79,Middle East & Africa
+2019-05-01,Mexico,20243.65,3.6000000000000005,Latin America & Caribbean
+2019-05-01,Netherlands,10733.78,4.22,Europe
+2019-05-01,Singapore,3397.05,2.95,Asia
+2019-05-01,South Korea,18069.26,3.0,Asia
+2019-05-01,Spain,14325.42,5.0,Europe
+2019-05-01,Taiwan,3309.24,4.21,Asia
+2019-05-01,Thailand,3401.03,6.18,Asia
+2019-06-01,Argentina,13120.37,4.8,Latin America & Caribbean
+2019-06-01,Brazil,9116.22,4.28,Latin America & Caribbean
+2019-06-01,Chile,19011.66,4.59,Latin America & Caribbean
+2019-06-01,Dominican Republic,1107.68,6.03,Latin America & Caribbean
+2019-06-01,India,3214.54,5.03,Asia
+2019-06-01,Italy,3072.32,3.03,Europe
+2019-06-01,Japan,14581.73,4.14,Asia
+2019-06-01,Jordan,7341.79,3.0300000000000002,Middle East & Africa
+2019-06-01,Mexico,16955.15,5.03,Latin America & Caribbean
+2019-06-01,Netherlands,3310.46,3.03,Europe
+2019-06-01,Panama,3282.16,7.82,Latin America & Caribbean
+2019-06-01,Portugal,6908.32,4.08,Europe
+2019-06-01,Singapore,3434.64,7.46,Asia
+2019-06-01,South Korea,20401.6,3.4099999999999997,Asia
+2019-06-01,Spain,13505.81,4.68,Europe
+2019-06-01,United Arab Emirates,3459.26,3.2,Middle East & Africa
+2019-07-01,Argentina,13065.71,5.049999999999999,Latin America & Caribbean
+2019-07-01,Brazil,6948.61,4.4,Latin America & Caribbean
+2019-07-01,Chile,9382.36,4.46,Latin America & Caribbean
+2019-07-01,India,3484.66,5.86,Asia
+2019-07-01,Italy,9962.62,5.17,Europe
+2019-07-01,Jamaica,836.66,4.86,Latin America & Caribbean
+2019-07-01,Japan,21242.04,6.569999999999999,Asia
+2019-07-01,Jordan,3448.56,6.140000000000001,Middle East & Africa
+2019-07-01,Kuwait,3405.13,5.39,Middle East & Africa
+2019-07-01,Mexico,24208.9,4.85,Latin America & Caribbean
+2019-07-01,Netherlands,3386.43,3.0800000000000005,Europe
+2019-07-01,Pakistan,3656.37,6.15,Asia
+2019-07-01,Poland,3694.26,3.05,Europe
+2019-07-01,Portugal,6994.18,5.54,Europe
+2019-07-01,Singapore,3570.19,5.39,Asia
+2019-07-01,South Korea,32662.53,4.63,Asia
+2019-07-01,Spain,3297.49,4.63,Europe
+2019-07-01,United Arab Emirates,3487.44,5.39,Middle East & Africa
+2019-08-01,Brazil,12868.21,4.65,Latin America & Caribbean
+2019-08-01,Chile,6296.73,5.580000000000001,Latin America & Caribbean
+2019-08-01,Colombia,649.22,5.46,Latin America & Caribbean
+2019-08-01,France,3248.58,5.46,Europe
+2019-08-01,India,7293.72,3.8300000000000005,Asia
+2019-08-01,Italy,6082.0,4.15,Europe
+2019-08-01,Jamaica,2945.54,4.96,Latin America & Caribbean
+2019-08-01,Japan,17506.47,6.62,Asia
+2019-08-01,Jordan,3277.28,5.04,Middle East & Africa
+2019-08-01,Kuwait,3401.22,5.04,Middle East & Africa
+2019-08-01,Mexico,13681.15,3.52,Latin America & Caribbean
+2019-08-01,Netherlands,6687.77,3.72,Europe
+2019-08-01,Poland,3537.15,4.96,Europe
+2019-08-01,Portugal,6050.74,4.79,Europe
+2019-08-01,South Korea,16995.02,5.25,Asia
+2019-08-01,Spain,15860.52,4.7,Europe
+2019-08-01,Taiwan,7207.07,5.68,Asia
+2019-08-01,United Arab Emirates,3502.25,5.04,Middle East & Africa
+2019-08-01,United Kingdom,1334.59,5.97,Europe
+2019-09-01,Belgium,3403.63,5.710000000000001,Europe
+2019-09-01,Brazil,6117.28,5.6,Latin America & Caribbean
+2019-09-01,Chile,9811.16,5.32,Latin America & Caribbean
+2019-09-01,Dominican Republic,2856.61,3.4,Latin America & Caribbean
+2019-09-01,France,6740.1,5.6,Europe
+2019-09-01,India,14355.18,4.95,Asia
+2019-09-01,Italy,3229.82,5.59,Europe
+2019-09-01,Japan,28084.21,5.37,Asia
+2019-09-01,Jordan,3616.08,5.170000000000001,Middle East & Africa
+2019-09-01,Mexico,10442.17,3.7,Latin America & Caribbean
+2019-09-01,Netherlands,3431.13,3.09,Europe
+2019-09-01,Pakistan,6511.72,5.39,Asia
+2019-09-01,Portugal,2924.45,5.08,Europe
+2019-09-01,South Korea,10817.66,4.83,Asia
+2019-09-01,Spain,37938.44,5.43,Europe
+2019-09-01,Thailand,3233.72,5.589999999999999,Asia
+2019-09-01,United Arab Emirates,3324.55,3.1,Middle East & Africa
+2019-09-01,United Kingdom,3303.46,4.59,Europe
+2019-10-01,Belgium,3402.21,3.34,Europe
+2019-10-01,Brazil,3344.96,5.79,Latin America & Caribbean
+2019-10-01,Chile,6608.26,4.47,Latin America & Caribbean
+2019-10-01,Dominican Republic,2927.36,5.3,Latin America & Caribbean
+2019-10-01,France,14228.05,5.46,Europe
+2019-10-01,India,6960.64,4.48,Asia
+2019-10-01,Japan,24503.67,6.030000000000001,Asia
+2019-10-01,Mexico,6437.13,5.95,Latin America & Caribbean
+2019-10-01,Netherlands,3456.19,6.3,Europe
+2019-10-01,Pakistan,3472.2,5.37,Asia
+2019-10-01,Poland,3488.8,5.8,Europe
+2019-10-01,Portugal,6620.96,5.33,Europe
+2019-10-01,Singapore,3462.82,5.37,Asia
+2019-10-01,South Korea,42233.49,4.79,Asia
+2019-10-01,Spain,13703.56,4.68,Europe
+2019-10-01,Taiwan,3137.64,3.79,Asia
+2019-10-01,Turkiye,3527.88,3.44,Europe
+2019-10-01,United Kingdom,26260.06,5.03,Europe
+2019-11-01,Belgium,3293.44,5.99,Europe
+2019-11-01,Brazil,3279.13,6.5,Latin America & Caribbean
+2019-11-01,Chile,3484.05,5.58,Latin America & Caribbean
+2019-11-01,France,26945.84,5.549999999999999,Europe
+2019-11-01,India,6933.06,6.900000000000001,Asia
+2019-11-01,Italy,6345.38,4.81,Europe
+2019-11-01,Jamaica,2463.93,5.99,Latin America & Caribbean
+2019-11-01,Japan,17602.84,7.03,Asia
+2019-11-01,Malaysia,3698.09,5.57,Asia
+2019-11-01,Mexico,3272.68,5.580000000000001,Latin America & Caribbean
+2019-11-01,Netherlands,10099.34,4.61,Europe
+2019-11-01,Pakistan,3246.87,5.99,Asia
+2019-11-01,Panama,478.06,5.99,Latin America & Caribbean
+2019-11-01,Poland,3432.47,4.99,Europe
+2019-11-01,South Korea,24962.16,5.489999999999999,Asia
+2019-11-01,Spain,19984.8,5.85,Europe
+2019-11-01,Taiwan,3736.16,5.499999999999999,Asia
+2019-11-01,Turkiye,7265.98,4.6,Europe
+2019-11-01,United Kingdom,39957.11,5.24,Europe
+2019-12-01,Bangladesh,3419.28,4.84,Asia
+2019-12-01,Belgium,10407.12,4.02,Europe
+2019-12-01,Chile,7207.49,5.56,Latin America & Caribbean
+2019-12-01,Dominican Republic,500.86,5.85,Latin America & Caribbean
+2019-12-01,France,14758.18,5.32,Europe
+2019-12-01,Greece,7752.24,6.12,Europe
+2019-12-01,India,7089.82,5.26,Asia
+2019-12-01,Italy,12763.63,4.51,Europe
+2019-12-01,Jamaica,2435.06,5.85,Latin America & Caribbean
+2019-12-01,Japan,21225.84,6.09,Asia
+2019-12-01,Lithuania,3454.94,4.33,Europe
+2019-12-01,Mexico,9696.16,4.2,Latin America & Caribbean
+2019-12-01,Netherlands,13404.65,5.76,Europe
+2019-12-01,Pakistan,3400.32,10.070000000000002,Asia
+2019-12-01,Poland,7012.52,5.660000000000001,Europe
+2019-12-01,Portugal,6345.26,4.6,Europe
+2019-12-01,Singapore,3374.74,6.35,Asia
+2019-12-01,South Korea,38139.2,5.72,Asia
+2019-12-01,Spain,13873.6,5.19,Europe
+2019-12-01,Taiwan,3658.05,6.35,Asia
+2019-12-01,Turkiye,536.32,5.36,Europe
+2019-12-01,United Kingdom,29748.79,5.26,Europe
+2020-01-01,Bangladesh,3640.49,4.15,Asia
+2020-01-01,Belgium,6760.67,4.11,Europe
+2020-01-01,Brazil,8437.77,4.53,Latin America & Caribbean
+2020-01-01,Chile,6087.36,5.47,Latin America & Caribbean
+2020-01-01,Colombia,524.81,4.99,Latin America & Caribbean
+2020-01-01,France,6563.33,3.48,Europe
+2020-01-01,Greece,11275.91,6.83,Europe
+2020-01-01,India,3308.76,5.28,Asia
+2020-01-01,Italy,6308.01,5.75,Europe
+2020-01-01,Jamaica,869.37,5.5,Latin America & Caribbean
+2020-01-01,Japan,31975.41,5.86,Asia
+2020-01-01,Malta,2599.69,5.12,Europe
+2020-01-01,Mexico,6763.91,3.92,Latin America & Caribbean
+2020-01-01,Netherlands,6681.13,4.68,Europe
+2020-01-01,Pakistan,3322.67,3.01,Asia
+2020-01-01,Poland,3282.39,2.39,Europe
+2020-01-01,South Korea,44320.19,4.97,Asia
+2020-01-01,Spain,24412.18,5.87,Europe
+2020-01-01,Taiwan,9317.11,4.83,Asia
+2020-01-01,Turkiye,32636.9,5.11,Europe
+2020-01-01,United Kingdom,30428.05,5.61,Europe
+2020-02-01,Belgium,9871.96,3.5500000000000003,Europe
+2020-02-01,Brazil,10433.17,4.16,Latin America & Caribbean
+2020-02-01,Chile,10730.63,4.85,Latin America & Caribbean
+2020-02-01,Colombia,1003.24,5.17,Latin America & Caribbean
+2020-02-01,France,20519.63,4.89,Europe
+2020-02-01,Italy,16615.79,4.57,Europe
+2020-02-01,Jamaica,2913.56,5.17,Latin America & Caribbean
+2020-02-01,Japan,21359.95,5.42,Asia
+2020-02-01,Malta,47.99,5.19,Europe
+2020-02-01,Mexico,3167.23,4.7,Latin America & Caribbean
+2020-02-01,Netherlands,14099.45,4.73,Europe
+2020-02-01,Pakistan,3566.99,5.2,Asia
+2020-02-01,Panama,3408.4,7.95,Latin America & Caribbean
+2020-02-01,Poland,6677.06,5.19,Europe
+2020-02-01,Portugal,6186.85,4.66,Europe
+2020-02-01,South Korea,11070.63,5.17,Asia
+2020-02-01,Spain,20239.86,5.13,Europe
+2020-02-01,Taiwan,7115.11,3.51,Asia
+2020-02-01,Thailand,3434.63,5.17,Asia
+2020-02-01,Turkiye,24303.24,4.96,Europe
+2020-02-01,United Kingdom,28883.77,5.31,Europe
+2020-03-01,Belgium,3723.67,2.09,Europe
+2020-03-01,Brazil,6890.69,4.84,Latin America & Caribbean
+2020-03-01,Chile,3215.77,4.6,Latin America & Caribbean
+2020-03-01,China,17698.87,4.65,Asia
+2020-03-01,Dominican Republic,2871.52,4.49,Latin America & Caribbean
+2020-03-01,France,23490.93,5.09,Europe
+2020-03-01,Greece,8892.5,4.99,Europe
+2020-03-01,India,17245.45,3.76,Asia
+2020-03-01,Israel,3197.07,5.130000000000001,Middle East & Africa
+2020-03-01,Italy,9894.66,5.09,Europe
+2020-03-01,Japan,21845.02,5.61,Asia
+2020-03-01,Mexico,7037.31,4.64,Latin America & Caribbean
+2020-03-01,Netherlands,13771.62,4.69,Europe
+2020-03-01,Panama,905.99,5.11,Latin America & Caribbean
+2020-03-01,Poland,3583.13,2.09,Europe
+2020-03-01,Singapore,10609.98,4.02,Asia
+2020-03-01,South Korea,28094.88,4.969999999999999,Asia
+2020-03-01,Spain,23656.89,5.2,Europe
+2020-03-01,Taiwan,6987.26,5.14,Asia
+2020-03-01,Thailand,3783.29,2.35,Asia
+2020-03-01,Turkiye,6489.24,5.11,Europe
+2020-03-01,United Kingdom,20202.07,4.5,Europe
+2020-04-01,Belgium,3323.7,3.25,Europe
+2020-04-01,Chile,14098.21,4.37,Latin America & Caribbean
+2020-04-01,China,21140.24,3.7199999999999998,Asia
+2020-04-01,Dominican Republic,1837.96,4.26,Latin America & Caribbean
+2020-04-01,France,16335.99,5.06,Europe
+2020-04-01,Greece,3233.11,4.89,Europe
+2020-04-01,India,16674.45,4.56,Asia
+2020-04-01,Italy,3135.26,6.669999999999999,Europe
+2020-04-01,Jamaica,5769.8,4.89,Latin America & Caribbean
+2020-04-01,Japan,18387.46,4.79,Asia
+2020-04-01,Kuwait,3296.93,4.39,Middle East & Africa
+2020-04-01,Lithuania,2944.63,2.46,Europe
+2020-04-01,Netherlands,10305.11,4.98,Europe
+2020-04-01,Pakistan,3334.15,2.46,Asia
+2020-04-01,Poland,3523.04,3.28,Europe
+2020-04-01,Portugal,10776.85,4.94,Europe
+2020-04-01,South Korea,24258.26,5.16,Asia
+2020-04-01,Spain,22942.77,4.5,Europe
+2020-04-01,Thailand,11048.66,4.59,Asia
+2020-04-01,Turkiye,14029.5,4.54,Europe
+2020-05-01,Argentina,8371.52,4.85,Latin America & Caribbean
+2020-05-01,Bangladesh,3405.57,5.58,Asia
+2020-05-01,Belgium,1348.31,5.08,Europe
+2020-05-01,Chile,11068.15,4.84,Latin America & Caribbean
+2020-05-01,China,14535.0,5.27,Asia
+2020-05-01,Dominican Republic,2554.35,6.12,Latin America & Caribbean
+2020-05-01,France,9546.33,5.76,Europe
+2020-05-01,Greece,3430.49,4.89,Europe
+2020-05-01,India,10534.09,5.25,Asia
+2020-05-01,Italy,6452.11,5.07,Europe
+2020-05-01,Japan,13729.14,6.18,Asia
+2020-05-01,Jordan,3294.38,4.62,Middle East & Africa
+2020-05-01,Lithuania,3473.21,5.08,Europe
+2020-05-01,Netherlands,6825.81,5.89,Europe
+2020-05-01,Panama,3069.51,5.33,Latin America & Caribbean
+2020-05-01,Poland,6258.36,5.12,Europe
+2020-05-01,South Korea,20920.87,5.11,Asia
+2020-05-01,Spain,29359.71,5.11,Europe
+2020-05-01,Taiwan,6662.16,5.74,Asia
+2020-05-01,Thailand,7397.08,4.85,Asia
+2020-05-01,Turkiye,6660.69,6.519999999999999,Europe
+2020-05-01,United Arab Emirates,3474.41,5.08,Middle East & Africa
+2020-06-01,Argentina,2229.45,3.9,Latin America & Caribbean
+2020-06-01,Chile,3313.07,5.58,Latin America & Caribbean
+2020-06-01,Greece,1075.5,5.26,Europe
+2020-06-01,India,10100.16,5.59,Asia
+2020-06-01,Israel,3276.77,3.9,Middle East & Africa
+2020-06-01,Italy,12997.95,4.91,Europe
+2020-06-01,Japan,21836.02,5.96,Asia
+2020-06-01,Lithuania,3049.48,5.0,Europe
+2020-06-01,Netherlands,6869.73,5.9,Europe
+2020-06-01,Poland,3385.25,6.67,Europe
+2020-06-01,South Korea,28170.53,5.0,Asia
+2020-06-01,Spain,9639.53,5.63,Europe
+2020-06-01,Taiwan,2953.23,3.9,Asia
+2020-07-01,Argentina,2217.65,6.44,Latin America & Caribbean
+2020-07-01,Bangladesh,3614.34,5.24,Asia
+2020-07-01,Chile,1515.21,6.4399999999999995,Latin America & Caribbean
+2020-07-01,China,10358.0,6.08,Asia
+2020-07-01,Greece,6543.89,6.42,Europe
+2020-07-01,India,7404.22,4.609999999999999,Asia
+2020-07-01,Israel,3317.43,5.24,Middle East & Africa
+2020-07-01,Italy,3232.42,4.89,Europe
+2020-07-01,Japan,10618.21,6.88,Asia
+2020-07-01,Netherlands,6745.61,5.9,Europe
+2020-07-01,Singapore,3690.03,5.5,Asia
+2020-07-01,South Korea,10492.41,4.73,Asia
+2020-07-01,Spain,13678.83,5.12,Europe
+2020-07-01,Thailand,3253.55,4.73,Asia
+2020-07-01,Turkiye,3221.93,4.89,Europe
+2020-07-01,United Arab Emirates,3276.61,5.08,Middle East & Africa
+2020-07-01,United Kingdom,2908.45,4.73,Europe
+2020-08-01,Argentina,2249.28,4.25,Latin America & Caribbean
+2020-08-01,Brazil,3519.59,2.53,Latin America & Caribbean
+2020-08-01,Chile,7428.49,7.05,Latin America & Caribbean
+2020-08-01,China,13699.4,6.58,Asia
+2020-08-01,Colombia,549.99,5.18,Latin America & Caribbean
+2020-08-01,Dominican Republic,2771.82,5.18,Latin America & Caribbean
+2020-08-01,India,10319.03,6.379999999999999,Asia
+2020-08-01,Israel,3001.39,4.66,Middle East & Africa
+2020-08-01,Italy,6733.78,3.92,Europe
+2020-08-01,Japan,22540.82,6.69,Asia
+2020-08-01,Kuwait,6885.87,6.099999999999999,Middle East & Africa
+2020-08-01,Mexico,3700.64,4.54,Latin America & Caribbean
+2020-08-01,Pakistan,3411.73,2.17,Asia
+2020-08-01,Singapore,2967.09,5.66,Asia
+2020-08-01,South Korea,13814.08,5.03,Asia
+2020-08-01,Spain,3221.84,5.290000000000001,Europe
+2020-08-01,United Arab Emirates,3358.92,6.92,Middle East & Africa
+2020-09-01,Chile,3276.71,5.97,Latin America & Caribbean
+2020-09-01,China,11245.39,6.4,Asia
+2020-09-01,Colombia,2547.75,6.0,Latin America & Caribbean
+2020-09-01,Greece,7026.59,4.35,Europe
+2020-09-01,India,10513.54,5.46,Asia
+2020-09-01,Israel,3041.07,6.0,Middle East & Africa
+2020-09-01,Jamaica,2610.28,3.07,Latin America & Caribbean
+2020-09-01,Japan,6854.81,5.17,Asia
+2020-09-01,Jordan,3577.64,5.5,Middle East & Africa
+2020-09-01,Kuwait,3507.53,5.459999999999999,Middle East & Africa
+2020-09-01,Lithuania,3307.87,6.469999999999999,Europe
+2020-09-01,Mexico,3284.61,5.49,Latin America & Caribbean
+2020-09-01,Netherlands,6670.67,5.169999999999999,Europe
+2020-09-01,Pakistan,9853.11,4.97,Asia
+2020-09-01,Panama,3228.24,7.8,Latin America & Caribbean
+2020-09-01,Portugal,6853.33,4.89,Europe
+2020-09-01,South Korea,32125.8,4.9,Asia
+2020-09-01,Spain,15206.21,5.38,Europe
+2020-09-01,Taiwan,9006.7,5.4,Asia
+2020-09-01,Turkiye,3610.68,4.06,Europe
+2020-09-01,United Kingdom,3664.48,6.59,Europe
+2020-10-01,Belgium,3285.11,5.42,Europe
+2020-10-01,Brazil,22426.71,6.97,Latin America & Caribbean
+2020-10-01,Chile,6836.08,5.19,Latin America & Caribbean
+2020-10-01,China,35115.06,5.3,Asia
+2020-10-01,Dominican Republic,5908.94,5.7,Latin America & Caribbean
+2020-10-01,France,6638.99,3.4,Europe
+2020-10-01,India,17761.65,4.97,Asia
+2020-10-01,Jamaica,2514.3,4.09,Latin America & Caribbean
+2020-10-01,Japan,31554.25,6.5,Asia
+2020-10-01,Kuwait,3602.56,4.949999999999999,Middle East & Africa
+2020-10-01,Lithuania,6190.83,3.51,Europe
+2020-10-01,Mexico,7398.02,5.06,Latin America & Caribbean
+2020-10-01,Netherlands,3603.44,4.91,Europe
+2020-10-01,Pakistan,10008.92,5.39,Asia
+2020-10-01,Panama,433.19,5.43,Latin America & Caribbean
+2020-10-01,Poland,3157.32,5.300000000000001,Europe
+2020-10-01,Portugal,3564.41,3.78,Europe
+2020-10-01,Singapore,3415.74,5.42,Asia
+2020-10-01,South Korea,14238.96,6.63,Asia
+2020-10-01,Spain,14117.74,5.499999999999999,Europe
+2020-10-01,Taiwan,3635.82,5.84,Asia
+2020-10-01,United Kingdom,17190.84,5.43,Europe
+2020-11-01,Belgium,3632.97,6.97,Europe
+2020-11-01,Brazil,30190.67,6.84,Latin America & Caribbean
+2020-11-01,Chile,3252.33,5.78,Latin America & Caribbean
+2020-11-01,China,45083.37,6.09,Asia
+2020-11-01,Dominican Republic,5105.56,5.88,Latin America & Caribbean
+2020-11-01,France,3390.08,5.96,Europe
+2020-11-01,Greece,3542.96,5.88,Europe
+2020-11-01,India,10299.03,6.48,Asia
+2020-11-01,Italy,3082.91,8.17,Europe
+2020-11-01,Japan,32966.63,6.69,Asia
+2020-11-01,Lithuania,3621.26,6.17,Europe
+2020-11-01,Mexico,3056.33,6.48,Latin America & Caribbean
+2020-11-01,Netherlands,6684.49,6.06,Europe
+2020-11-01,Pakistan,3436.28,5.88,Asia
+2020-11-01,Panama,1448.01,5.880000000000001,Latin America & Caribbean
+2020-11-01,Portugal,5829.51,5.41,Europe
+2020-11-01,Singapore,7658.22,6.05,Asia
+2020-11-01,South Korea,49102.6,6.6,Asia
+2020-11-01,Spain,9907.41,6.32,Europe
+2020-11-01,Taiwan,6216.44,5.02,Asia
+2020-11-01,Thailand,3704.6,5.99,Asia
+2020-11-01,Turkiye,12817.24,5.87,Europe
+2020-11-01,United Kingdom,26543.84,6.130000000000001,Europe
+2020-12-01,Brazil,29927.43,6.34,Latin America & Caribbean
+2020-12-01,Chile,9792.65,5.76,Latin America & Caribbean
+2020-12-01,China,45525.43,6.09,Asia
+2020-12-01,Croatia,3274.95,6.5,Europe
+2020-12-01,Dominican Republic,5000.29,6.08,Latin America & Caribbean
+2020-12-01,France,3752.01,6.8500000000000005,Europe
+2020-12-01,Greece,3382.45,5.85,Europe
+2020-12-01,India,10241.3,6.1,Asia
+2020-12-01,Jamaica,2374.24,6.03,Latin America & Caribbean
+2020-12-01,Japan,54004.04,6.52,Asia
+2020-12-01,Lithuania,6291.23,6.04,Europe
+2020-12-01,Netherlands,3315.58,8.06,Europe
+2020-12-01,Panama,270.52,5.85,Latin America & Caribbean
+2020-12-01,Poland,7033.12,6.98,Europe
+2020-12-01,Portugal,3711.26,6.85,Europe
+2020-12-01,South Korea,39617.42,5.97,Asia
+2020-12-01,Spain,13582.55,6.68,Europe
+2020-12-01,Taiwan,12469.51,5.959999999999999,Asia
+2020-12-01,Turkiye,20187.74,5.99,Europe
+2020-12-01,United Kingdom,30377.69,5.99,Europe
+2021-01-01,Bangladesh,3147.74,2.84,Asia
+2021-01-01,Brazil,21131.86,7.07,Latin America & Caribbean
+2021-01-01,Chile,9784.4,5.68,Latin America & Caribbean
+2021-01-01,China,38940.29,5.86,Asia
+2021-01-01,Dominican Republic,6895.34,5.99,Latin America & Caribbean
+2021-01-01,France,3587.37,5.86,Europe
+2021-01-01,Greece,600.01,5.35,Europe
+2021-01-01,India,20366.52,5.87,Asia
+2021-01-01,Jamaica,3708.0,5.86,Latin America & Caribbean
+2021-01-01,Japan,64331.45,5.97,Asia
+2021-01-01,Netherlands,2948.64,5.36,Europe
+2021-01-01,Pakistan,3682.3,4.37,Asia
+2021-01-01,Panama,516.22,5.86,Latin America & Caribbean
+2021-01-01,Singapore,3688.14,5.88,Asia
+2021-01-01,South Korea,55936.12,5.78,Asia
+2021-01-01,Spain,7377.44,6.08,Europe
+2021-01-01,Taiwan,10319.31,4.98,Asia
+2021-01-01,Turkiye,26658.54,5.900000000000001,Europe
+2021-01-01,United Kingdom,21436.07,5.52,Europe
+2021-02-01,Brazil,13118.26,7.23,Latin America & Caribbean
+2021-02-01,Chile,6524.3,6.71,Latin America & Caribbean
+2021-02-01,China,3414.95,4.29,Asia
+2021-02-01,Dominican Republic,5689.01,8.65,Latin America & Caribbean
+2021-02-01,France,14851.24,6.46,Europe
+2021-02-01,India,13776.03,6.37,Asia
+2021-02-01,Jamaica,2364.69,6.19,Latin America & Caribbean
+2021-02-01,Japan,18271.27,6.35,Asia
+2021-02-01,Lithuania,6850.95,5.910000000000001,Europe
+2021-02-01,Mexico,13354.07,5.46,Latin America & Caribbean
+2021-02-01,Netherlands,22777.19,5.65,Europe
+2021-02-01,Poland,7099.14,6.69,Europe
+2021-02-01,Portugal,3359.97,5.169999999999999,Europe
+2021-02-01,South Korea,18093.95,6.39,Asia
+2021-02-01,Spain,3732.99,6.24,Europe
+2021-02-01,Turkiye,20651.92,6.739999999999999,Europe
+2021-02-01,United Kingdom,34342.55,5.93,Europe
+2021-03-01,Argentina,2238.26,6.3,Latin America & Caribbean
+2021-03-01,Bangladesh,3565.64,5.84,Asia
+2021-03-01,Belgium,3483.99,4.48,Europe
+2021-03-01,Brazil,21977.28,6.29,Latin America & Caribbean
+2021-03-01,Chile,21320.44,5.92,Latin America & Caribbean
+2021-03-01,China,28476.3,6.15,Asia
+2021-03-01,Croatia,7367.3,6.329999999999999,Europe
+2021-03-01,Dominican Republic,5576.72,5.91,Latin America & Caribbean
+2021-03-01,France,33677.79,6.5,Europe
+2021-03-01,Greece,6805.27,5.13,Europe
+2021-03-01,India,17381.06,5.84,Asia
+2021-03-01,Israel,2826.24,6.22,Middle East & Africa
+2021-03-01,Italy,10739.26,6.400000000000001,Europe
+2021-03-01,Jamaica,2457.76,6.3,Latin America & Caribbean
+2021-03-01,Japan,27673.16,6.74,Asia
+2021-03-01,Kuwait,3821.22,6.39,Middle East & Africa
+2021-03-01,Lithuania,3228.47,6.81,Europe
+2021-03-01,Netherlands,24203.75,5.59,Europe
+2021-03-01,Pakistan,3420.88,8.1,Asia
+2021-03-01,Panama,3278.52,5.84,Latin America & Caribbean
+2021-03-01,Poland,3507.32,6.3,Europe
+2021-03-01,Singapore,3303.26,4.21,Asia
+2021-03-01,South Korea,32202.59,5.27,Asia
+2021-03-01,Spain,13900.15,5.73,Europe
+2021-03-01,Taiwan,13449.62,5.38,Asia
+2021-03-01,Turkiye,3619.31,6.34,Europe
+2021-03-01,United Kingdom,17439.61,6.22,Europe
+2021-04-01,Argentina,4485.4,6.02,Latin America & Caribbean
+2021-04-01,Bangladesh,10218.53,5.35,Asia
+2021-04-01,Brazil,11614.66,5.59,Latin America & Caribbean
+2021-04-01,Chile,10292.59,5.72,Latin America & Caribbean
+2021-04-01,China,50474.03,5.52,Asia
+2021-04-01,Colombia,891.9,6.02,Latin America & Caribbean
+2021-04-01,Croatia,3665.95,6.02,Europe
+2021-04-01,Dominican Republic,2905.47,5.68,Latin America & Caribbean
+2021-04-01,France,36119.84,5.54,Europe
+2021-04-01,India,13751.85,5.27,Asia
+2021-04-01,Israel,3225.05,4.92,Middle East & Africa
+2021-04-01,Italy,6896.03,6.62,Europe
+2021-04-01,Jamaica,2369.74,5.99,Latin America & Caribbean
+2021-04-01,Japan,28755.83,5.830000000000001,Asia
+2021-04-01,Kuwait,3704.93,5.53,Middle East & Africa
+2021-04-01,Lithuania,3078.01,5.93,Europe
+2021-04-01,Malta,2928.48,5.99,Europe
+2021-04-01,Netherlands,17059.76,5.95,Europe
+2021-04-01,Pakistan,3322.53,5.77,Asia
+2021-04-01,Poland,7381.72,5.910000000000001,Europe
+2021-04-01,Portugal,7357.84,5.74,Europe
+2021-04-01,Singapore,3659.68,3.97,Asia
+2021-04-01,South Korea,21683.49,5.98,Asia
+2021-04-01,Spain,22974.42,6.099999999999999,Europe
+2021-04-01,Taiwan,6594.26,5.22,Asia
+2021-04-01,Thailand,7388.07,3.93,Asia
+2021-04-01,United Kingdom,13877.06,6.650000000000001,Europe
+2021-05-01,Argentina,16225.52,5.88,Latin America & Caribbean
+2021-05-01,Bangladesh,6948.29,6.74,Asia
+2021-05-01,Belgium,2100.14,7.07,Europe
+2021-05-01,Brazil,19726.28,5.85,Latin America & Caribbean
+2021-05-01,Chile,17597.53,6.3,Latin America & Caribbean
+2021-05-01,China,37731.19,6.19,Asia
+2021-05-01,Croatia,3364.0,6.42,Europe
+2021-05-01,Dominican Republic,5282.53,6.340000000000001,Latin America & Caribbean
+2021-05-01,France,11926.23,6.69,Europe
+2021-05-01,Greece,6796.01,5.88,Europe
+2021-05-01,India,28258.61,6.12,Asia
+2021-05-01,Italy,2922.87,5.88,Europe
+2021-05-01,Jamaica,2925.35,6.38,Latin America & Caribbean
+2021-05-01,Japan,25058.43,6.68,Asia
+2021-05-01,Lithuania,3048.8,6.36,Europe
+2021-05-01,Netherlands,26611.05,6.06,Europe
+2021-05-01,Panama,2341.3,7.07,Latin America & Caribbean
+2021-05-01,Poland,3581.05,6.36,Europe
+2021-05-01,Portugal,10765.15,4.52,Europe
+2021-05-01,Singapore,3089.27,6.42,Asia
+2021-05-01,South Korea,46033.36,6.56,Asia
+2021-05-01,Spain,5233.59,6.519999999999999,Europe
+2021-05-01,Taiwan,10157.47,6.4,Asia
+2021-05-01,Thailand,3452.76,6.41,Asia
+2021-05-01,Turkiye,3016.75,6.18,Europe
+2021-05-01,United Kingdom,10586.31,5.56,Europe
+2021-06-01,Argentina,19311.99,5.95,Latin America & Caribbean
+2021-06-01,Bangladesh,3493.38,5.8500000000000005,Asia
+2021-06-01,Brazil,32292.76,6.47,Latin America & Caribbean
+2021-06-01,China,42318.95,6.379999999999999,Asia
+2021-06-01,Croatia,2923.09,6.45,Europe
+2021-06-01,Dominican Republic,4669.68,7.2,Latin America & Caribbean
+2021-06-01,France,3682.86,4.43,Europe
+2021-06-01,India,16502.79,6.36,Asia
+2021-06-01,Italy,3425.01,4.02,Europe
+2021-06-01,Jamaica,2926.61,6.45,Latin America & Caribbean
+2021-06-01,Japan,39782.67,6.89,Asia
+2021-06-01,Kuwait,7126.47,6.21,Middle East & Africa
+2021-06-01,Lithuania,3285.43,6.65,Europe
+2021-06-01,Netherlands,3029.57,6.45,Europe
+2021-06-01,Pakistan,3375.53,3.43,Asia
+2021-06-01,Poland,10634.88,7.800000000000001,Europe
+2021-06-01,Portugal,5538.23,4.91,Europe
+2021-06-01,South Korea,55918.34,6.27,Asia
+2021-06-01,Spain,7832.76,5.69,Europe
+2021-06-01,Taiwan,3097.26,5.37,Asia
+2021-07-01,Argentina,22797.62,6.980000000000001,Latin America & Caribbean
+2021-07-01,Brazil,39637.46,6.71,Latin America & Caribbean
+2021-07-01,Chile,19912.76,7.680000000000001,Latin America & Caribbean
+2021-07-01,China,42222.43,6.750000000000001,Asia
+2021-07-01,Croatia,3298.91,5.0600000000000005,Europe
+2021-07-01,Dominican Republic,1806.25,7.27,Latin America & Caribbean
+2021-07-01,Greece,6650.52,6.92,Europe
+2021-07-01,India,13090.24,7.4,Asia
+2021-07-01,Italy,6826.24,6.93,Europe
+2021-07-01,Japan,24894.91,7.500000000000001,Asia
+2021-07-01,Lithuania,6468.96,7.07,Europe
+2021-07-01,Mexico,758.34,7.18,Latin America & Caribbean
+2021-07-01,Netherlands,10597.21,6.24,Europe
+2021-07-01,Pakistan,13428.03,7.03,Asia
+2021-07-01,Poland,6619.47,7.54,Europe
+2021-07-01,Portugal,3296.21,7.16,Europe
+2021-07-01,Singapore,3449.3,7.14,Asia
+2021-07-01,South Korea,39314.49,7.230000000000001,Asia
+2021-07-01,Spain,8630.32,6.14,Europe
+2021-07-01,Taiwan,20653.25,6.22,Asia
+2021-07-01,Turkiye,5590.73,7.51,Europe
+2021-08-01,Argentina,14362.8,7.61,Latin America & Caribbean
+2021-08-01,Bangladesh,7084.72,5.88,Asia
+2021-08-01,Brazil,34203.6,7.97,Latin America & Caribbean
+2021-08-01,Chile,16262.08,6.51,Latin America & Caribbean
+2021-08-01,China,51662.1,7.25,Asia
+2021-08-01,Colombia,919.12,7.6899999999999995,Latin America & Caribbean
+2021-08-01,Croatia,2980.36,7.66,Europe
+2021-08-01,Dominican Republic,5901.24,8.23,Latin America & Caribbean
+2021-08-01,France,7111.43,6.62,Europe
+2021-08-01,Greece,3607.42,7.67,Europe
+2021-08-01,India,20592.05,7.74,Asia
+2021-08-01,Italy,3400.77,7.66,Europe
+2021-08-01,Jamaica,2904.4,7.67,Latin America & Caribbean
+2021-08-01,Japan,19979.0,8.04,Asia
+2021-08-01,Kuwait,3297.68,8.66,Middle East & Africa
+2021-08-01,Lithuania,1676.65,8.24,Europe
+2021-08-01,Netherlands,7347.18,8.15,Europe
+2021-08-01,Pakistan,3319.02,7.62,Asia
+2021-08-01,Panama,1389.7,7.3,Latin America & Caribbean
+2021-08-01,Portugal,6382.37,7.63,Europe
+2021-08-01,South Korea,50101.42,7.15,Asia
+2021-08-01,Spain,23068.13,7.85,Europe
+2021-08-01,Taiwan,6728.03,6.2,Asia
+2021-08-01,Thailand,3706.82,7.69,Asia
+2021-09-01,Argentina,1949.54,6.45,Latin America & Caribbean
+2021-09-01,Bangladesh,3276.11,8.04,Asia
+2021-09-01,Brazil,38282.49,8.42,Latin America & Caribbean
+2021-09-01,Chile,7928.59,7.53,Latin America & Caribbean
+2021-09-01,China,48583.65,7.970000000000001,Asia
+2021-09-01,Colombia,435.98,8.06,Latin America & Caribbean
+2021-09-01,France,6577.72,7.74,Europe
+2021-09-01,Greece,799.13,8.65,Europe
+2021-09-01,India,23940.69,7.9799999999999995,Asia
+2021-09-01,Indonesia,1117.61,7.760000000000001,Asia
+2021-09-01,Israel,2854.76,8.06,Middle East & Africa
+2021-09-01,Jamaica,2930.72,8.04,Latin America & Caribbean
+2021-09-01,Japan,10290.08,8.16,Asia
+2021-09-01,Kuwait,10333.08,8.17,Middle East & Africa
+2021-09-01,Lithuania,3282.14,8.04,Europe
+2021-09-01,Malta,2498.48,7.81,Europe
+2021-09-01,Netherlands,10424.47,7.780000000000001,Europe
+2021-09-01,Pakistan,9641.77,7.98,Asia
+2021-09-01,Portugal,3695.89,7.03,Europe
+2021-09-01,South Korea,31374.98,7.94,Asia
+2021-09-01,Spain,31273.72,7.95,Europe
+2021-09-01,Taiwan,5789.29,9.13,Asia
+2021-09-01,Turkiye,24176.17,8.1,Europe
+2021-09-01,United Kingdom,3099.11,7.54,Europe
+2021-10-01,Brazil,40768.57,9.69,Latin America & Caribbean
+2021-10-01,Chile,6364.25,8.56,Latin America & Caribbean
+2021-10-01,China,42201.75,9.19,Asia
+2021-10-01,Dominican Republic,5619.02,9.75,Latin America & Caribbean
+2021-10-01,France,9333.18,9.14,Europe
+2021-10-01,Greece,1515.43,9.74,Europe
+2021-10-01,India,10548.46,8.66,Asia
+2021-10-01,Indonesia,476.65,9.74,Asia
+2021-10-01,Jamaica,1829.1,9.72,Latin America & Caribbean
+2021-10-01,Japan,37666.48,9.63,Asia
+2021-10-01,Kuwait,6192.73,9.73,Middle East & Africa
+2021-10-01,Mexico,1088.02,9.72,Latin America & Caribbean
+2021-10-01,Netherlands,17157.24,8.92,Europe
+2021-10-01,Pakistan,3138.19,7.97,Asia
+2021-10-01,Panama,910.53,9.74,Latin America & Caribbean
+2021-10-01,Poland,3269.56,9.76,Europe
+2021-10-01,Portugal,10459.14,16.23,Europe
+2021-10-01,South Korea,33836.28,9.36,Asia
+2021-10-01,Spain,35638.13,9.32,Europe
+2021-10-01,Taiwan,7122.92,8.67,Asia
+2021-10-01,Turkiye,19384.88,9.7,Europe
+2021-10-01,United Kingdom,3301.74,10.269999999999998,Europe
+2021-11-01,Brazil,10714.95,9.26,Latin America & Caribbean
+2021-11-01,Chile,2956.42,10.15,Latin America & Caribbean
+2021-11-01,China,50227.85,9.61,Asia
+2021-11-01,Croatia,9415.88,10.33,Europe
+2021-11-01,Dominican Republic,2780.25,9.08,Latin America & Caribbean
+2021-11-01,France,10021.06,10.14,Europe
+2021-11-01,Greece,7629.36,8.96,Europe
+2021-11-01,India,14806.91,10.06,Asia
+2021-11-01,Indonesia,456.46,10.66,Asia
+2021-11-01,Jamaica,638.98,10.15,Latin America & Caribbean
+2021-11-01,Japan,33946.95,10.53,Asia
+2021-11-01,Netherlands,8829.04,10.04,Europe
+2021-11-01,Pakistan,2489.71,9.14,Asia
+2021-11-01,Poland,7068.05,10.16,Europe
+2021-11-01,Portugal,5380.37,10.1,Europe
+2021-11-01,Singapore,3728.37,9.65,Asia
+2021-11-01,South Korea,30786.9,9.52,Asia
+2021-11-01,Spain,22821.06,10.05,Europe
+2021-11-01,Taiwan,3404.34,10.13,Asia
+2021-11-01,Turkiye,47330.4,9.77,Europe
+2021-11-01,United Kingdom,30647.9,9.83,Europe
+2021-12-01,Argentina,2077.4,7.98,Latin America & Caribbean
+2021-12-01,Brazil,24246.01,8.78,Latin America & Caribbean
+2021-12-01,Chile,2937.76,8.79,Latin America & Caribbean
+2021-12-01,China,17050.33,8.88,Asia
+2021-12-01,Croatia,3117.17,9.3,Europe
+2021-12-01,Dominican Republic,5969.36,7.900000000000001,Latin America & Caribbean
+2021-12-01,France,33891.67,8.52,Europe
+2021-12-01,Greece,5305.16,9.27,Europe
+2021-12-01,India,3202.57,7.620000000000001,Asia
+2021-12-01,Indonesia,1217.9,7.889999999999999,Asia
+2021-12-01,Japan,24297.44,8.93,Asia
+2021-12-01,Netherlands,23353.54,8.76,Europe
+2021-12-01,Poland,7158.61,9.28,Europe
+2021-12-01,Portugal,9629.95,8.91,Europe
+2021-12-01,South Korea,38201.26,9.51,Asia
+2021-12-01,Spain,32578.82,9.24,Europe
+2021-12-01,Taiwan,12034.08,14.449999999999998,Asia
+2021-12-01,Turkiye,38420.23,10.58,Europe
+2021-12-01,United Kingdom,60315.34,8.65,Europe
+2022-01-01,Belgium,13786.41,8.98,Europe
+2022-01-01,Brazil,17321.6,7.53,Latin America & Caribbean
+2022-01-01,Chile,3162.05,6.900000000000001,Latin America & Caribbean
+2022-01-01,Colombia,485.63,6.5,Latin America & Caribbean
+2022-01-01,Croatia,9083.85,7.359999999999999,Europe
+2022-01-01,Dominican Republic,6647.03,8.05,Latin America & Caribbean
+2022-01-01,France,50084.13,7.549999999999999,Europe
+2022-01-01,Greece,1802.13,7.48,Europe
+2022-01-01,India,6865.53,7.45,Asia
+2022-01-01,Italy,7036.74,7.54,Europe
+2022-01-01,Japan,21527.04,7.819999999999999,Asia
+2022-01-01,Lithuania,3517.69,7.2,Europe
+2022-01-01,Netherlands,16278.55,7.68,Europe
+2022-01-01,Panama,3255.06,7.87,Latin America & Caribbean
+2022-01-01,Poland,3695.39,7.66,Europe
+2022-01-01,Portugal,2868.37,7.15,Europe
+2022-01-01,South Korea,21824.23,11.43,Asia
+2022-01-01,Spain,49378.88,7.92,Europe
+2022-01-01,Taiwan,6210.71,7.23,Asia
+2022-01-01,Thailand,3489.91,8.17,Asia
+2022-01-01,Turkiye,45080.86,9.54,Europe
+2022-01-01,United Kingdom,60059.9,7.94,Europe
+2022-02-01,Bangladesh,5895.76,9.02,Asia
+2022-02-01,Belgium,7691.38,9.75,Europe
+2022-02-01,Brazil,10659.61,9.47,Latin America & Caribbean
+2022-02-01,China,3356.72,9.77,Asia
+2022-02-01,Croatia,5869.52,10.25,Europe
+2022-02-01,France,39646.49,10.51,Europe
+2022-02-01,Greece,8093.94,8.36,Europe
+2022-02-01,India,7209.54,9.04,Asia
+2022-02-01,Indonesia,716.95,10.24,Asia
+2022-02-01,Italy,13629.25,9.59,Europe
+2022-02-01,Japan,10214.24,10.38,Asia
+2022-02-01,Kuwait,5277.14,8.97,Middle East & Africa
+2022-02-01,Lithuania,3131.15,10.76,Europe
+2022-02-01,Malta,2345.26,8.89,Europe
+2022-02-01,Netherlands,31590.69,9.24,Europe
+2022-02-01,Panama,3069.3,10.749999999999998,Latin America & Caribbean
+2022-02-01,Poland,7474.7,10.439999999999998,Europe
+2022-02-01,Portugal,3702.9,9.2,Europe
+2022-02-01,South Korea,27489.12,9.51,Asia
+2022-02-01,Spain,39358.64,9.9,Europe
+2022-02-01,Taiwan,6115.03,9.14,Asia
+2022-02-01,Thailand,4880.06,9.13,Asia
+2022-02-01,Turkiye,43697.11,10.06,Europe
+2022-02-01,United Kingdom,25301.21,9.92,Europe
+2022-03-01,Bangladesh,3420.97,8.29,Asia
+2022-03-01,Belgium,17743.34,13.31,Europe
+2022-03-01,Brazil,2235.51,7.490000000000001,Latin America & Caribbean
+2022-03-01,Chile,3213.78,8.8,Latin America & Caribbean
+2022-03-01,China,7527.3,7.73,Asia
+2022-03-01,Croatia,3357.77,8.32,Europe
+2022-03-01,Dominican Republic,6530.04,8.16,Latin America & Caribbean
+2022-03-01,France,64414.71,10.47,Europe
+2022-03-01,Greece,4116.03,8.23,Europe
+2022-03-01,India,10437.62,7.77,Asia
+2022-03-01,Italy,7088.1,8.01,Europe
+2022-03-01,Japan,17696.57,8.22,Asia
+2022-03-01,Lithuania,5699.77,8.28,Europe
+2022-03-01,Netherlands,24922.07,7.72,Europe
+2022-03-01,Poland,3831.43,7.170000000000001,Europe
+2022-03-01,Portugal,10727.51,7.53,Europe
+2022-03-01,Singapore,6725.19,9.55,Asia
+2022-03-01,South Korea,19289.12,8.49,Asia
+2022-03-01,Spain,59223.79,8.38,Europe
+2022-03-01,Taiwan,12161.29,7.470000000000001,Asia
+2022-03-01,Turkiye,16629.27,8.58,Europe
+2022-03-01,United Kingdom,56799.46,8.07,Europe
+2022-04-01,Argentina,9932.97,9.01,Latin America & Caribbean
+2022-04-01,Belgium,7341.26,7.98,Europe
+2022-04-01,Brazil,3447.84,9.35,Latin America & Caribbean
+2022-04-01,Chile,3530.05,8.06,Latin America & Caribbean
+2022-04-01,China,10216.88,9.28,Asia
+2022-04-01,Croatia,6763.06,9.19,Europe
+2022-04-01,Dominican Republic,3645.35,9.17,Latin America & Caribbean
+2022-04-01,France,56343.3,9.870000000000001,Europe
+2022-04-01,Greece,1336.21,9.17,Europe
+2022-04-01,India,14223.47,8.75,Asia
+2022-04-01,Italy,15519.16,12.97,Europe
+2022-04-01,Japan,13231.19,9.41,Asia
+2022-04-01,Kuwait,7297.69,8.81,Middle East & Africa
+2022-04-01,Lithuania,13769.99,8.93,Europe
+2022-04-01,Netherlands,28395.12,9.0,Europe
+2022-04-01,Pakistan,3074.31,9.17,Asia
+2022-04-01,Panama,1536.37,17.9,Latin America & Caribbean
+2022-04-01,Poland,13882.25,17.02,Europe
+2022-04-01,Portugal,6631.8,8.99,Europe
+2022-04-01,South Korea,13813.39,9.22,Asia
+2022-04-01,Spain,40259.02,8.74,Europe
+2022-04-01,Taiwan,9541.41,8.37,Asia
+2022-04-01,Turkiye,6636.97,20.61,Europe
+2022-04-01,United Kingdom,39774.91,9.39,Europe
+2022-05-01,Argentina,20110.62,10.87,Latin America & Caribbean
+2022-05-01,Bangladesh,3346.36,12.23,Asia
+2022-05-01,Belgium,3441.47,11.39,Europe
+2022-05-01,Brazil,15303.05,15.33,Latin America & Caribbean
+2022-05-01,Chile,9943.02,10.47,Latin America & Caribbean
+2022-05-01,Croatia,8542.7,11.16,Europe
+2022-05-01,Dominican Republic,4963.65,11.72,Latin America & Caribbean
+2022-05-01,France,47150.48,11.68,Europe
+2022-05-01,Greece,12650.37,12.34,Europe
+2022-05-01,India,7152.2,10.98,Asia
+2022-05-01,Italy,21695.65,11.17,Europe
+2022-05-01,Japan,24024.49,11.36,Asia
+2022-05-01,Kuwait,14204.41,10.81,Middle East & Africa
+2022-05-01,Lithuania,11236.82,11.59,Europe
+2022-05-01,Netherlands,28901.75,11.78,Europe
+2022-05-01,Panama,1192.02,11.36,Latin America & Caribbean
+2022-05-01,Poland,18223.7,16.31,Europe
+2022-05-01,Portugal,3887.64,11.15,Europe
+2022-05-01,South Korea,17537.69,11.36,Asia
+2022-05-01,Spain,40336.56,11.21,Europe
+2022-05-01,Taiwan,15975.01,12.82,Asia
+2022-05-01,Thailand,3418.69,10.92,Asia
+2022-05-01,Turkiye,7280.56,10.84,Europe
+2022-05-01,United Kingdom,10608.17,11.75,Europe
+2022-06-01,Argentina,25245.96,15.76,Latin America & Caribbean
+2022-06-01,Belgium,7023.27,12.329999999999998,Europe
+2022-06-01,Brazil,3857.03,15.42,Latin America & Caribbean
+2022-06-01,China,7329.26,13.07,Asia
+2022-06-01,Colombia,911.89,20.24,Latin America & Caribbean
+2022-06-01,Croatia,7925.2,12.62,Europe
+2022-06-01,Dominican Republic,5837.91,13.480000000000002,Latin America & Caribbean
+2022-06-01,France,37563.94,13.59,Europe
+2022-06-01,Greece,9632.65,12.99,Europe
+2022-06-01,India,10653.3,15.289999999999997,Asia
+2022-06-01,Italy,7136.59,13.08,Europe
+2022-06-01,Japan,21561.36,12.23,Asia
+2022-06-01,Kuwait,8104.59,12.079999999999998,Middle East & Africa
+2022-06-01,Lithuania,6728.51,13.43,Europe
+2022-06-01,Mexico,3292.32,13.31,Latin America & Caribbean
+2022-06-01,Netherlands,34419.5,12.64,Europe
+2022-06-01,Panama,623.44,13.79,Latin America & Caribbean
+2022-06-01,Poland,14282.2,18.67,Europe
+2022-06-01,Portugal,5581.91,12.02,Europe
+2022-06-01,Singapore,3352.18,12.81,Asia
+2022-06-01,South Korea,25053.63,12.819999999999999,Asia
+2022-06-01,Spain,29638.78,12.66,Europe
+2022-06-01,Taiwan,6891.98,13.049999999999999,Asia
+2022-06-01,Thailand,6919.51,27.81,Asia
+2022-06-01,Turkiye,7541.67,11.26,Europe
+2022-06-01,United Kingdom,3326.09,13.02,Europe
+2022-07-01,Argentina,9447.58,15.76,Latin America & Caribbean
+2022-07-01,Brazil,5192.31,10.96,Latin America & Caribbean
+2022-07-01,Chile,6917.1,10.78,Latin America & Caribbean
+2022-07-01,China,783.94,10.53,Asia
+2022-07-01,Croatia,4599.81,10.83,Europe
+2022-07-01,Dominican Republic,6532.41,10.540000000000001,Latin America & Caribbean
+2022-07-01,France,53443.11,11.01,Europe
+2022-07-01,Greece,12922.0,10.82,Europe
+2022-07-01,India,13901.79,11.09,Asia
+2022-07-01,Italy,9914.0,11.21,Europe
+2022-07-01,Japan,18188.62,10.72,Asia
+2022-07-01,Kuwait,5381.58,10.53,Middle East & Africa
+2022-07-01,Lithuania,7947.1,10.1,Europe
+2022-07-01,Netherlands,32636.65,13.35,Europe
+2022-07-01,Poland,17779.97,19.07,Europe
+2022-07-01,Portugal,6412.39,10.29,Europe
+2022-07-01,Singapore,6275.06,10.66,Asia
+2022-07-01,South Korea,34342.09,12.67,Asia
+2022-07-01,Spain,34395.7,13.75,Europe
+2022-07-01,Taiwan,9353.2,10.53,Asia
+2022-07-01,United Kingdom,3796.75,10.76,Europe
+2022-08-01,Argentina,2202.35,17.99,Latin America & Caribbean
+2022-08-01,Belgium,3588.7,13.42,Europe
+2022-08-01,Brazil,10542.2,13.61,Latin America & Caribbean
+2022-08-01,China,10271.7,12.01,Asia
+2022-08-01,Colombia,606.29,13.03,Latin America & Caribbean
+2022-08-01,Croatia,7824.47,20.14,Europe
+2022-08-01,Dominican Republic,3357.17,13.42,Latin America & Caribbean
+2022-08-01,France,33885.17,14.08,Europe
+2022-08-01,Greece,10762.73,22.48,Europe
+2022-08-01,India,10264.61,12.63,Asia
+2022-08-01,Indonesia,966.67,13.03,Asia
+2022-08-01,Italy,15462.38,11.88,Europe
+2022-08-01,Japan,20155.64,12.71,Asia
+2022-08-01,Kuwait,6415.2,13.239999999999998,Middle East & Africa
+2022-08-01,Lithuania,7579.41,14.42,Europe
+2022-08-01,Netherlands,50019.87,16.6,Europe
+2022-08-01,Poland,6884.87,26.74,Europe
+2022-08-01,Portugal,3201.84,12.53,Europe
+2022-08-01,South Korea,36033.48,14.13,Asia
+2022-08-01,Spain,26140.39,12.66,Europe
+2022-08-01,Taiwan,8901.33,11.85,Asia
+2022-08-01,Thailand,3606.71,12.56,Asia
+2022-08-01,United Kingdom,21263.32,16.77,Europe
+2022-09-01,Belgium,9164.56,12.91,Europe
+2022-09-01,Chile,3364.54,14.299999999999999,Latin America & Caribbean
+2022-09-01,China,10275.07,13.34,Asia
+2022-09-01,Croatia,9072.68,13.01,Europe
+2022-09-01,Dominican Republic,3196.32,14.3,Latin America & Caribbean
+2022-09-01,France,57942.53,17.8,Europe
+2022-09-01,India,10527.65,13.01,Asia
+2022-09-01,Indonesia,508.89,11.76,Asia
+2022-09-01,Italy,8354.98,13.19,Europe
+2022-09-01,Jamaica,130.03,13.76,Latin America & Caribbean
+2022-09-01,Japan,7005.46,13.28,Asia
+2022-09-01,Kuwait,7038.3,27.16,Middle East & Africa
+2022-09-01,Lithuania,3541.0,13.32,Europe
+2022-09-01,Netherlands,30924.0,16.21,Europe
+2022-09-01,Poland,16917.02,23.0,Europe
+2022-09-01,Portugal,5806.26,13.369999999999997,Europe
+2022-09-01,South Korea,19736.29,13.65,Asia
+2022-09-01,Spain,21263.41,13.51,Europe
+2022-09-01,Taiwan,9752.57,13.13,Asia
+2022-09-01,Thailand,3673.37,13.76,Asia
+2022-09-01,Turkiye,5457.8,14.9,Europe
+2022-09-01,United Kingdom,51467.48,17.08,Europe
+2022-10-01,Belgium,7190.15,21.89,Europe
+2022-10-01,Brazil,3439.06,9.23,Latin America & Caribbean
+2022-10-01,China,22598.49,10.67,Asia
+2022-10-01,Colombia,3699.09,10.9,Latin America & Caribbean
+2022-10-01,Croatia,2921.65,9.16,Europe
+2022-10-01,Dominican Republic,3469.42,32.26,Latin America & Caribbean
+2022-10-01,France,41959.23,14.070000000000002,Europe
+2022-10-01,Greece,4424.12,31.679999999999996,Europe
+2022-10-01,India,7005.16,10.13,Asia
+2022-10-01,Indonesia,624.59,10.93,Asia
+2022-10-01,Japan,10683.86,10.48,Asia
+2022-10-01,Kuwait,3299.32,10.78,Middle East & Africa
+2022-10-01,Lithuania,7071.86,10.62,Europe
+2022-10-01,Netherlands,39703.33,12.27,Europe
+2022-10-01,Poland,7094.53,23.82,Europe
+2022-10-01,Portugal,7004.93,10.149999999999999,Europe
+2022-10-01,Singapore,6627.59,23.619999999999997,Asia
+2022-10-01,South Korea,38844.14,15.309999999999999,Asia
+2022-10-01,Spain,26369.38,14.12,Europe
+2022-10-01,Taiwan,9040.65,10.9,Asia
+2022-10-01,Turkiye,10332.89,10.65,Europe
+2022-10-01,United Kingdom,46039.78,12.27,Europe
+2022-11-01,China,17308.26,12.85,Asia
+2022-11-01,Croatia,5121.81,9.3,Europe
+2022-11-01,France,50655.48,12.86,Europe
+2022-11-01,Greece,421.19,8.96,Europe
+2022-11-01,India,10137.67,8.57,Asia
+2022-11-01,Indonesia,505.44,8.86,Asia
+2022-11-01,Italy,3205.2,9.52,Europe
+2022-11-01,Japan,24396.39,8.65,Asia
+2022-11-01,Lithuania,3708.22,8.74,Europe
+2022-11-01,Malta,2927.57,8.26,Europe
+2022-11-01,Netherlands,20644.63,11.91,Europe
+2022-11-01,Panama,3833.19,8.86,Latin America & Caribbean
+2022-11-01,Poland,3452.77,28.06,Europe
+2022-11-01,Portugal,3732.06,9.52,Europe
+2022-11-01,South Korea,14069.28,8.84,Asia
+2022-11-01,Spain,26445.47,9.1,Europe
+2022-11-01,Taiwan,3591.84,8.96,Asia
+2022-11-01,Turkiye,31430.46,10.25,Europe
+2022-11-01,United Kingdom,76693.16,12.42,Europe
+2022-12-01,Belgium,3274.14,9.0,Europe
+2022-12-01,China,6991.7,11.25,Asia
+2022-12-01,Croatia,6203.95,10.01,Europe
+2022-12-01,Dominican Republic,6644.31,9.86,Latin America & Caribbean
+2022-12-01,Finland,329.27,10.28,Europe
+2022-12-01,France,38310.57,11.45,Europe
+2022-12-01,Germany,7112.39,19.269999999999996,Europe
+2022-12-01,Greece,2869.13,10.72,Europe
+2022-12-01,India,14139.4,9.82,Asia
+2022-12-01,Indonesia,3256.35,10.74,Asia
+2022-12-01,Italy,6992.42,9.59,Europe
+2022-12-01,Japan,20535.35,10.38,Asia
+2022-12-01,Lithuania,3280.82,10.28,Europe
+2022-12-01,Mexico,539.43,10.6,Latin America & Caribbean
+2022-12-01,Netherlands,39892.93,10.26,Europe
+2022-12-01,Panama,249.13,8.56,Latin America & Caribbean
+2022-12-01,Poland,13884.69,22.250000000000004,Europe
+2022-12-01,Portugal,10025.36,9.7,Europe
+2022-12-01,South Korea,24699.59,10.19,Asia
+2022-12-01,Spain,33847.4,16.14,Europe
+2022-12-01,Taiwan,9203.3,9.91,Asia
+2022-12-01,Turkiye,17979.1,12.43,Europe
+2022-12-01,United Kingdom,69331.54,12.56,Europe
+2023-01-01,Bangladesh,3369.5,38.92,Asia
+2023-01-01,Belgium,3640.43,8.05,Europe
+2023-01-01,Chile,3307.11,6.7,Latin America & Caribbean
+2023-01-01,China,17895.9,12.81,Asia
+2023-01-01,Croatia,2913.05,7.99,Europe
+2023-01-01,Dominican Republic,3643.25,7.119999999999999,Latin America & Caribbean
+2023-01-01,France,34123.58,11.97,Europe
+2023-01-01,Germany,14313.56,12.95,Europe
+2023-01-01,Greece,3206.94,8.36,Europe
+2023-01-01,India,6956.49,7.9,Asia
+2023-01-01,Indonesia,804.83,6.700000000000001,Asia
+2023-01-01,Italy,6925.03,8.75,Europe
+2023-01-01,Japan,17696.03,8.05,Asia
+2023-01-01,Lithuania,6713.33,8.21,Europe
+2023-01-01,Malta,2592.03,7.919999999999999,Europe
+2023-01-01,Mexico,3219.05,8.34,Latin America & Caribbean
+2023-01-01,Netherlands,36452.68,11.5,Europe
+2023-01-01,Panama,2718.2,8.97,Latin America & Caribbean
+2023-01-01,Poland,11537.92,8.43,Europe
+2023-01-01,Portugal,6815.68,7.69,Europe
+2023-01-01,South Korea,24507.43,15.48,Asia
+2023-01-01,Spain,13986.81,9.09,Europe
+2023-01-01,Taiwan,3470.65,7.39,Asia
+2023-01-01,Thailand,3738.45,8.42,Asia
+2023-01-01,Turkiye,39282.84,9.41,Europe
+2023-01-01,United Kingdom,63031.64,10.65,Europe
+2023-02-01,Argentina,2287.06,16.56,Latin America & Caribbean
+2023-02-01,Belgium,7322.27,7.86,Europe
+2023-02-01,China,2565.23,6.64,Asia
+2023-02-01,Croatia,6005.71,7.32,Europe
+2023-02-01,Dominican Republic,3513.93,26.83,Latin America & Caribbean
+2023-02-01,France,39457.23,11.27,Europe
+2023-02-01,Germany,8229.24,15.72,Europe
+2023-02-01,Greece,6781.16,4.9,Europe
+2023-02-01,India,14064.38,8.54,Asia
+2023-02-01,Italy,17554.72,13.4,Europe
+2023-02-01,Japan,14058.5,7.0,Asia
+2023-02-01,Netherlands,39301.14,11.78,Europe
+2023-02-01,Poland,10347.35,5.91,Europe
+2023-02-01,Portugal,6137.77,5.85,Europe
+2023-02-01,South Korea,22672.26,6.42,Asia
+2023-02-01,Spain,32137.83,7.58,Europe
+2023-02-01,Taiwan,6557.02,6.02,Asia
+2023-02-01,Thailand,1828.82,6.67,Asia
+2023-02-01,Turkiye,13443.68,7.460000000000001,Europe
+2023-02-01,United Kingdom,71702.47,7.29,Europe
+2023-03-01,Argentina,2343.0,4.69,Latin America & Caribbean
+2023-03-01,Belgium,8053.3,12.17,Europe
+2023-03-01,Brazil,1333.68,4.69,Latin America & Caribbean
+2023-03-01,Chile,7271.25,9.05,Latin America & Caribbean
+2023-03-01,China,5131.72,5.75,Asia
+2023-03-01,Croatia,3694.29,5.42,Europe
+2023-03-01,Dominican Republic,875.8,5.89,Latin America & Caribbean
+2023-03-01,Finland,6461.73,17.74,Europe
+2023-03-01,France,28581.48,5.94,Europe
+2023-03-01,Germany,24841.46,11.609999999999998,Europe
+2023-03-01,Greece,3156.22,5.84,Europe
+2023-03-01,India,10230.32,5.73,Asia
+2023-03-01,Italy,13698.55,5.71,Europe
+2023-03-01,Jamaica,429.8,5.47,Latin America & Caribbean
+2023-03-01,Japan,20102.23,6.66,Asia
+2023-03-01,Lithuania,3598.75,4.79,Europe
+2023-03-01,Mexico,3050.76,5.89,Latin America & Caribbean
+2023-03-01,Netherlands,61017.26,7.84,Europe
+2023-03-01,Panama,3208.64,6.41,Latin America & Caribbean
+2023-03-01,Poland,7236.01,8.3,Europe
+2023-03-01,Portugal,6133.19,5.09,Europe
+2023-03-01,South Korea,10806.75,5.89,Asia
+2023-03-01,Spain,38095.65,7.6,Europe
+2023-03-01,Taiwan,10310.6,5.09,Asia
+2023-03-01,Thailand,4249.1,4.59,Asia
+2023-03-01,Turkiye,11866.37,10.11,Europe
+2023-03-01,United Kingdom,70498.68,7.66,Europe
+2023-04-01,Argentina,11536.22,8.73,Latin America & Caribbean
+2023-04-01,Belgium,4844.14,5.14,Europe
+2023-04-01,Brazil,3597.99,4.97,Latin America & Caribbean
+2023-04-01,China,3426.47,10.699999999999998,Asia
+2023-04-01,Croatia,3163.01,5.92,Europe
+2023-04-01,Dominican Republic,6900.61,15.22,Latin America & Caribbean
+2023-04-01,France,53210.86,8.32,Europe
+2023-04-01,Germany,18546.02,5.5,Europe
+2023-04-01,Greece,3904.77,4.37,Europe
+2023-04-01,India,14585.47,4.97,Asia
+2023-04-01,Italy,17377.64,6.54,Europe
+2023-04-01,Japan,13686.91,5.4399999999999995,Asia
+2023-04-01,Kuwait,3706.94,4.93,Middle East & Africa
+2023-04-01,Lithuania,3412.27,4.66,Europe
+2023-04-01,Netherlands,60234.43,5.81,Europe
+2023-04-01,Poland,7165.07,4.8,Europe
+2023-04-01,Portugal,4236.56,5.0,Europe
+2023-04-01,South Korea,24733.81,5.44,Asia
+2023-04-01,Spain,13679.59,7.88,Europe
+2023-04-01,Taiwan,9773.74,7.12,Asia
+2023-04-01,Thailand,4224.52,4.06,Asia
+2023-04-01,Turkiye,13908.42,5.03,Europe
+2023-04-01,United Kingdom,75835.68,6.67,Europe
+2023-05-01,Argentina,26929.63,12.59,Latin America & Caribbean
+2023-05-01,Bangladesh,3561.4,2.9299999999999997,Asia
+2023-05-01,Belgium,3809.09,4.4,Europe
+2023-05-01,Brazil,4196.02,18.72,Latin America & Caribbean
+2023-05-01,Chile,6418.62,5.49,Latin America & Caribbean
+2023-05-01,China,6593.36,5.650000000000001,Asia
+2023-05-01,Colombia,2846.98,5.760000000000001,Latin America & Caribbean
+2023-05-01,Croatia,2932.45,5.26,Europe
+2023-05-01,Dominican Republic,7871.14,22.5,Latin America & Caribbean
+2023-05-01,Finland,6934.95,13.58,Europe
+2023-05-01,France,51355.32,5.63,Europe
+2023-05-01,Germany,16002.02,9.48,Europe
+2023-05-01,Greece,4498.37,4.81,Europe
+2023-05-01,India,7139.63,5.39,Asia
+2023-05-01,Italy,18844.65,5.56,Europe
+2023-05-01,Jamaica,287.61,5.81,Latin America & Caribbean
+2023-05-01,Japan,31208.4,6.27,Asia
+2023-05-01,Kuwait,3802.24,4.4,Middle East & Africa
+2023-05-01,Lithuania,7047.67,5.59,Europe
+2023-05-01,Netherlands,64538.46,6.04,Europe
+2023-05-01,Panama,3288.57,5.43,Latin America & Caribbean
+2023-05-01,Poland,17422.06,4.82,Europe
+2023-05-01,Portugal,10424.44,5.49,Europe
+2023-05-01,South Korea,10957.91,5.47,Asia
+2023-05-01,Spain,12266.08,7.58,Europe
+2023-05-01,Taiwan,10261.74,6.28,Asia
+2023-05-01,United Kingdom,25241.83,5.58,Europe
+2023-06-01,Argentina,22662.68,13.560000000000002,Latin America & Caribbean
+2023-06-01,Bangladesh,3623.78,5.58,Asia
+2023-06-01,Belgium,6953.15,5.0,Europe
+2023-06-01,Brazil,8627.72,10.99,Latin America & Caribbean
+2023-06-01,Chile,4010.51,5.2,Latin America & Caribbean
+2023-06-01,China,20260.6,15.68,Asia
+2023-06-01,Dominican Republic,7443.1,2.78,Latin America & Caribbean
+2023-06-01,Finland,1621.83,5.150000000000001,Europe
+2023-06-01,France,45568.69,5.38,Europe
+2023-06-01,Germany,15769.43,5.58,Europe
+2023-06-01,Greece,2923.63,5.15,Europe
+2023-06-01,India,14488.36,5.61,Asia
+2023-06-01,Italy,13959.31,6.01,Europe
+2023-06-01,Jamaica,0.39,5.45,Latin America & Caribbean
+2023-06-01,Japan,28030.92,6.449999999999999,Asia
+2023-06-01,Kuwait,10669.99,5.23,Middle East & Africa
+2023-06-01,Lithuania,3629.03,5.109999999999999,Europe
+2023-06-01,Netherlands,45866.06,5.83,Europe
+2023-06-01,Poland,18045.96,5.79,Europe
+2023-06-01,Portugal,3193.84,4.51,Europe
+2023-06-01,Singapore,10009.04,5.26,Asia
+2023-06-01,South Korea,17043.73,5.58,Asia
+2023-06-01,Spain,12273.83,10.739999999999998,Europe
+2023-06-01,Taiwan,6847.52,6.7700000000000005,Asia
+2023-06-01,Thailand,4242.04,4.48,Asia
+2023-07-01,Argentina,11162.2,5.41,Latin America & Caribbean
+2023-07-01,Chile,7144.13,5.7299999999999995,Latin America & Caribbean
+2023-07-01,China,35336.56,6.31,Asia
+2023-07-01,Croatia,10120.72,5.75,Europe
+2023-07-01,Dominican Republic,6075.54,5.96,Latin America & Caribbean
+2023-07-01,El Salvador,0.81,5.629999999999999,Latin America & Caribbean
+2023-07-01,Finland,3666.32,6.8100000000000005,Europe
+2023-07-01,France,20589.04,6.15,Europe
+2023-07-01,Germany,17244.96,9.83,Europe
+2023-07-01,India,20494.0,6.21,Asia
+2023-07-01,Indonesia,1097.28,5.72,Asia
+2023-07-01,Italy,13923.45,5.969999999999999,Europe
+2023-07-01,Jamaica,1441.53,5.63,Latin America & Caribbean
+2023-07-01,Japan,44016.46,6.510000000000001,Asia
+2023-07-01,Jordan,3281.68,6.070000000000001,Middle East & Africa
+2023-07-01,Kuwait,7081.2,6.919999999999999,Middle East & Africa
+2023-07-01,Lithuania,3375.39,6.070000000000001,Europe
+2023-07-01,Mexico,1954.44,5.63,Latin America & Caribbean
+2023-07-01,Netherlands,53296.46,6.459999999999999,Europe
+2023-07-01,Panama,3295.09,5.63,Latin America & Caribbean
+2023-07-01,Poland,3635.11,4.48,Europe
+2023-07-01,Portugal,9845.04,5.73,Europe
+2023-07-01,South Korea,16461.54,5.9,Asia
+2023-07-01,Spain,34106.09,6.27,Europe
+2023-07-01,Taiwan,13090.17,5.33,Asia
+2023-07-01,Thailand,7463.48,7.75,Asia
+2023-08-01,Bangladesh,7094.91,5.67,Asia
+2023-08-01,Belgium,3362.72,2.87,Europe
+2023-08-01,Brazil,3287.41,5.94,Latin America & Caribbean
+2023-08-01,Chile,3065.02,5.869999999999999,Latin America & Caribbean
+2023-08-01,China,14252.15,5.36,Asia
+2023-08-01,Colombia,3148.88,7.7,Latin America & Caribbean
+2023-08-01,Croatia,3023.07,6.46,Europe
+2023-08-01,Dominican Republic,10054.73,6.58,Latin America & Caribbean
+2023-08-01,Finland,6630.33,5.81,Europe
+2023-08-01,France,34332.08,5.81,Europe
+2023-08-01,Germany,20708.57,6.94,Europe
+2023-08-01,Greece,4700.29,5.83,Europe
+2023-08-01,India,13712.86,6.19,Asia
+2023-08-01,Indonesia,766.44,5.32,Asia
+2023-08-01,Italy,21519.09,7.01,Europe
+2023-08-01,Jamaica,0.2,6.57,Latin America & Caribbean
+2023-08-01,Japan,31302.27,6.68,Asia
+2023-08-01,Kuwait,3288.86,5.7,Middle East & Africa
+2023-08-01,Lithuania,7005.02,5.550000000000001,Europe
+2023-08-01,Netherlands,53596.37,6.5,Europe
+2023-08-01,Poland,10549.84,7.1,Europe
+2023-08-01,Portugal,6660.14,5.15,Europe
+2023-08-01,Singapore,3384.07,5.94,Asia
+2023-08-01,South Korea,34932.49,5.91,Asia
+2023-08-01,Spain,20023.44,6.89,Europe
+2023-08-01,Taiwan,14117.42,6.17,Asia
+2023-08-01,Thailand,14793.13,4.86,Asia
+2023-08-01,United Kingdom,3655.41,5.96,Europe
+2023-09-01,Belgium,13696.74,5.33,Europe
+2023-09-01,Brazil,6561.15,5.96,Latin America & Caribbean
+2023-09-01,China,10221.88,5.62,Asia
+2023-09-01,Colombia,10322.45,7.430000000000001,Latin America & Caribbean
+2023-09-01,Croatia,10541.55,5.5,Europe
+2023-09-01,Dominican Republic,6733.98,6.05,Latin America & Caribbean
+2023-09-01,Finland,7057.01,7.33,Europe
+2023-09-01,France,32016.2,6.35,Europe
+2023-09-01,Germany,17228.37,8.15,Europe
+2023-09-01,Greece,1967.97,5.11,Europe
+2023-09-01,India,24452.48,6.019999999999999,Asia
+2023-09-01,Indonesia,488.88,10.74,Asia
+2023-09-01,Italy,22094.03,6.27,Europe
+2023-09-01,Jamaica,4033.62,5.06,Latin America & Caribbean
+2023-09-01,Japan,33374.69,6.64,Asia
+2023-09-01,Kuwait,6635.78,5.97,Middle East & Africa
+2023-09-01,Lithuania,10666.23,5.84,Europe
+2023-09-01,Netherlands,39744.66,6.55,Europe
+2023-09-01,Panama,3196.15,6.53,Latin America & Caribbean
+2023-09-01,Poland,14120.7,5.45,Europe
+2023-09-01,Portugal,6135.39,5.23,Europe
+2023-09-01,Singapore,6648.68,8.53,Asia
+2023-09-01,South Korea,24112.02,6.360000000000001,Asia
+2023-09-01,Spain,10233.85,5.89,Europe
+2023-09-01,Taiwan,13201.4,5.33,Asia
+2023-09-01,Turkiye,3530.98,6.03,Europe
+2023-09-01,United Kingdom,7463.88,6.88,Europe
+2023-10-01,Belgium,20774.62,6.02,Europe
+2023-10-01,Brazil,3720.43,11.88,Latin America & Caribbean
+2023-10-01,China,18013.42,5.62,Asia
+2023-10-01,Colombia,6689.36,5.25,Latin America & Caribbean
+2023-10-01,Dominican Republic,8825.69,7.71,Latin America & Caribbean
+2023-10-01,France,54071.84,6.73,Europe
+2023-10-01,Germany,17900.94,8.01,Europe
+2023-10-01,India,13698.36,5.739999999999999,Asia
+2023-10-01,Italy,6849.69,8.16,Europe
+2023-10-01,Jamaica,1829.49,12.09,Latin America & Caribbean
+2023-10-01,Japan,24356.84,6.34,Asia
+2023-10-01,Lithuania,6476.03,8.92,Europe
+2023-10-01,Mexico,1776.4,12.09,Latin America & Caribbean
+2023-10-01,Netherlands,49700.71,6.71,Europe
+2023-10-01,Philippines,3378.3,9.25,Asia
+2023-10-01,Poland,14213.36,7.06,Europe
+2023-10-01,Portugal,7125.05,5.469999999999999,Europe
+2023-10-01,Singapore,3278.61,6.25,Asia
+2023-10-01,South Korea,28224.26,7.13,Asia
+2023-10-01,Spain,49791.54,6.74,Europe
+2023-10-01,Taiwan,6685.59,9.66,Asia
+2023-10-01,Thailand,7537.9,6.4,Asia
+2023-10-01,Turkiye,4506.61,6.27,Europe
+2023-10-01,United Kingdom,24900.47,5.82,Europe
+2023-11-01,Bangladesh,3239.74,4.89,Asia
+2023-11-01,Belgium,10288.12,6.89,Europe
+2023-11-01,Brazil,3563.14,6.26,Latin America & Caribbean
+2023-11-01,China,25600.76,7.12,Asia
+2023-11-01,Colombia,1844.3,6.46,Latin America & Caribbean
+2023-11-01,Croatia,9994.73,8.18,Europe
+2023-11-01,Dominican Republic,8646.81,6.91,Latin America & Caribbean
+2023-11-01,Finland,3334.95,4.89,Europe
+2023-11-01,France,58907.43,7.31,Europe
+2023-11-01,Germany,14382.24,8.06,Europe
+2023-11-01,India,7440.91,6.14,Asia
+2023-11-01,Italy,23786.03,8.29,Europe
+2023-11-01,Jamaica,119.27,6.240000000000001,Latin America & Caribbean
+2023-11-01,Japan,24895.74,8.09,Asia
+2023-11-01,Netherlands,36150.29,8.26,Europe
+2023-11-01,Panama,3530.45,5.709999999999999,Latin America & Caribbean
+2023-11-01,Philippines,3444.6,11.69,Asia
+2023-11-01,Poland,14499.77,6.5,Europe
+2023-11-01,Portugal,3204.37,5.64,Europe
+2023-11-01,South Korea,26139.52,6.29,Asia
+2023-11-01,Spain,17279.66,6.91,Europe
+2023-11-01,Taiwan,3104.26,6.64,Asia
+2023-11-01,Thailand,7581.21,6.57,Asia
+2023-11-01,Turkiye,27559.68,7.56,Europe
+2023-11-01,United Kingdom,47641.79,6.41,Europe
+2023-12-01,Bangladesh,3257.48,9.61,Asia
+2023-12-01,Belgium,14272.02,5.91,Europe
+2023-12-01,Brazil,3707.92,5.65,Latin America & Caribbean
+2023-12-01,China,13949.3,6.86,Asia
+2023-12-01,Colombia,7161.69,6.37,Latin America & Caribbean
+2023-12-01,Croatia,3050.36,5.26,Europe
+2023-12-01,Dominican Republic,3176.55,11.46,Latin America & Caribbean
+2023-12-01,Finland,2761.72,11.46,Europe
+2023-12-01,France,40692.29,6.65,Europe
+2023-12-01,Germany,19438.56,7.83,Europe
+2023-12-01,Greece,8286.92,6.29,Europe
+2023-12-01,India,17061.95,5.88,Asia
+2023-12-01,Italy,21283.42,5.9,Europe
+2023-12-01,Jamaica,477.23,6.69,Latin America & Caribbean
+2023-12-01,Japan,27461.05,6.58,Asia
+2023-12-01,Lithuania,3408.55,6.700000000000001,Europe
+2023-12-01,Mexico,3659.94,9.81,Latin America & Caribbean
+2023-12-01,Netherlands,48657.98,7.31,Europe
+2023-12-01,Pakistan,3140.91,11.759999999999998,Asia
+2023-12-01,Panama,328.06,11.76,Latin America & Caribbean
+2023-12-01,Poland,10861.7,5.22,Europe
+2023-12-01,Portugal,2944.77,6.71,Europe
+2023-12-01,South Korea,35187.17,6.03,Asia
+2023-12-01,Spain,15629.29,6.25,Europe
+2023-12-01,Taiwan,6655.2,5.56,Asia
+2023-12-01,Thailand,3818.21,10.58,Asia
+2023-12-01,Turkiye,42304.28,5.73,Europe
+2023-12-01,United Kingdom,60208.68,6.909999999999999,Europe
+2024-01-01,Belgium,14254.52,6.38,Europe
+2024-01-01,Brazil,7322.08,6.56,Latin America & Caribbean
+2024-01-01,Chile,3696.31,5.63,Latin America & Caribbean
+2024-01-01,China,7944.06,5.06,Asia
+2024-01-01,Colombia,6465.37,5.83,Latin America & Caribbean
+2024-01-01,Croatia,9464.02,7.829999999999999,Europe
+2024-01-01,Dominican Republic,7488.98,8.66,Latin America & Caribbean
+2024-01-01,France,28048.8,5.7,Europe
+2024-01-01,Germany,17370.88,8.03,Europe
+2024-01-01,Greece,7153.43,6.67,Europe
+2024-01-01,India,10685.34,6.32,Asia
+2024-01-01,Italy,24767.21,6.26,Europe
+2024-01-01,Jamaica,4944.13,5.34,Latin America & Caribbean
+2024-01-01,Japan,19340.1,6.27,Asia
+2024-01-01,Lithuania,1083.43,5.63,Europe
+2024-01-01,Mexico,2601.69,6.29,Latin America & Caribbean
+2024-01-01,Netherlands,41873.25,7.76,Europe
+2024-01-01,Panama,3677.06,9.62,Latin America & Caribbean
+2024-01-01,Poland,5745.99,7.900000000000001,Europe
+2024-01-01,Portugal,9503.18,5.73,Europe
+2024-01-01,Singapore,3193.55,5.81,Asia
+2024-01-01,South Korea,20639.71,6.27,Asia
+2024-01-01,Spain,38812.36,6.28,Europe
+2024-01-01,Taiwan,6554.77,5.58,Asia
+2024-01-01,Thailand,7904.43,5.54,Asia
+2024-01-01,Turkiye,42693.31,6.349999999999999,Europe
+2024-01-01,United Kingdom,42928.49,7.130000000000001,Europe
+2024-02-01,Belgium,9386.33,5.67,Europe
+2024-02-01,Brazil,6180.44,4.35,Latin America & Caribbean
+2024-02-01,Chile,3521.55,4.55,Latin America & Caribbean
+2024-02-01,China,16311.51,5.4,Asia
+2024-02-01,Colombia,6100.81,5.97,Latin America & Caribbean
+2024-02-01,Croatia,3376.64,4.55,Europe
+2024-02-01,Dominican Republic,7105.55,5.32,Latin America & Caribbean
+2024-02-01,France,49362.8,7.16,Europe
+2024-02-01,Germany,16715.0,7.44,Europe
+2024-02-01,Greece,3136.48,5.42,Europe
+2024-02-01,India,13529.57,5.68,Asia
+2024-02-01,Italy,11455.12,6.13,Europe
+2024-02-01,Jamaica,587.59,3.82,Latin America & Caribbean
+2024-02-01,Japan,22827.11,6.009999999999999,Asia
+2024-02-01,Kuwait,3175.14,6.01,Middle East & Africa
+2024-02-01,Lithuania,7173.97,5.76,Europe
+2024-02-01,Mexico,86.68,3.8200000000000003,Latin America & Caribbean
+2024-02-01,Netherlands,45501.33,6.559999999999999,Europe
+2024-02-01,Poland,10701.87,6.32,Europe
+2024-02-01,Portugal,9384.22,5.65,Europe
+2024-02-01,Singapore,6851.36,5.72,Asia
+2024-02-01,South Korea,16192.62,6.75,Asia
+2024-02-01,Spain,13660.45,5.970000000000001,Europe
+2024-02-01,Taiwan,13150.73,5.62,Asia
+2024-02-01,Thailand,8808.61,6.67,Asia
+2024-02-01,Turkiye,20454.13,6.419999999999999,Europe
+2024-02-01,United Kingdom,34117.19,6.96,Europe
+2024-03-01,Bangladesh,3280.78,4.95,Asia
+2024-03-01,Belgium,6899.05,5.1,Europe
+2024-03-01,Chile,6438.66,7.83,Latin America & Caribbean
+2024-03-01,China,17375.79,5.92,Asia
+2024-03-01,Colombia,7973.89,6.02,Latin America & Caribbean
+2024-03-01,Croatia,10201.73,3.98,Europe
+2024-03-01,Dominican Republic,4551.7,9.18,Latin America & Caribbean
+2024-03-01,France,60571.73,5.420000000000001,Europe
+2024-03-01,Germany,17060.09,8.97,Europe
+2024-03-01,Greece,3240.02,4.03,Europe
+2024-03-01,India,13841.93,4.86,Asia
+2024-03-01,Italy,10255.81,4.95,Europe
+2024-03-01,Jamaica,0.91,4.13,Latin America & Caribbean
+2024-03-01,Japan,28923.35,5.14,Asia
+2024-03-01,Jordan,3476.96,4.95,Middle East & Africa
+2024-03-01,Kuwait,7206.93,4.03,Middle East & Africa
+2024-03-01,Lithuania,3640.6,7.14,Europe
+2024-03-01,Netherlands,57169.25,4.94,Europe
+2024-03-01,Panama,3448.02,5.29,Latin America & Caribbean
+2024-03-01,Poland,3685.26,5.48,Europe
+2024-03-01,Portugal,2932.19,3.86,Europe
+2024-03-01,Singapore,7031.35,6.37,Asia
+2024-03-01,South Korea,21023.43,4.71,Asia
+2024-03-01,Spain,21849.4,4.8,Europe
+2024-03-01,Taiwan,10373.86,5.18,Asia
+2024-03-01,Thailand,14736.91,4.88,Asia
+2024-03-01,Turkiye,8962.76,7.17,Europe
+2024-03-01,United Kingdom,13663.37,6.22,Europe
+2024-04-01,Argentina,8674.37,5.73,Latin America & Caribbean
+2024-04-01,Bangladesh,3288.62,4.91,Asia
+2024-04-01,Belgium,3246.55,4.98,Europe
+2024-04-01,Brazil,1363.57,5.42,Latin America & Caribbean
+2024-04-01,Chile,5440.99,4.59,Latin America & Caribbean
+2024-04-01,China,10025.09,4.65,Asia
+2024-04-01,Colombia,1444.15,5.0,Latin America & Caribbean
+2024-04-01,Dominican Republic,12446.28,5.36,Latin America & Caribbean
+2024-04-01,Finland,3215.0,5.430000000000001,Europe
+2024-04-01,France,37671.53,4.8,Europe
+2024-04-01,Germany,21478.78,7.72,Europe
+2024-04-01,India,20843.49,5.18,Asia
+2024-04-01,Italy,14040.49,4.69,Europe
+2024-04-01,Jamaica,0.93,4.68,Latin America & Caribbean
+2024-04-01,Japan,22226.9,5.48,Asia
+2024-04-01,Jordan,3652.4,5.0,Middle East & Africa
+2024-04-01,Netherlands,47485.82,5.04,Europe
+2024-04-01,Panama,3264.99,4.67,Latin America & Caribbean
+2024-04-01,Poland,3576.15,7.58,Europe
+2024-04-01,Portugal,6468.73,4.57,Europe
+2024-04-01,Singapore,3617.13,3.78,Asia
+2024-04-01,South Korea,17456.56,4.9,Asia
+2024-04-01,Spain,10127.25,4.72,Europe
+2024-04-01,Taiwan,13346.98,5.1,Asia
+2024-04-01,Thailand,19341.88,5.07,Asia
+2024-04-01,Turkiye,3057.28,4.65,Europe
+2024-04-01,United Kingdom,6886.8,6.16,Europe
+2024-05-01,Argentina,17469.7,5.1,Latin America & Caribbean
+2024-05-01,Brazil,5941.33,4.95,Latin America & Caribbean
+2024-05-01,Chile,7329.59,6.45,Latin America & Caribbean
+2024-05-01,China,25862.62,5.11,Asia
+2024-05-01,Colombia,435.51,4.97,Latin America & Caribbean
+2024-05-01,Croatia,3570.33,4.46,Europe
+2024-05-01,Dominican Republic,5945.52,4.88,Latin America & Caribbean
+2024-05-01,Finland,3321.45,4.02,Europe
+2024-05-01,France,19797.23,4.84,Europe
+2024-05-01,Germany,26177.37,7.02,Europe
+2024-05-01,Greece,5182.37,7.71,Europe
+2024-05-01,India,45268.65,5.12,Asia
+2024-05-01,Indonesia,432.22,5.86,Asia
+2024-05-01,Italy,10813.91,5.57,Europe
+2024-05-01,Japan,41154.96,5.84,Asia
+2024-05-01,Jordan,3675.51,5.56,Middle East & Africa
+2024-05-01,Kuwait,7215.63,4.13,Middle East & Africa
+2024-05-01,Malaysia,7165.79,4.95,Asia
+2024-05-01,Mexico,3190.47,4.86,Latin America & Caribbean
+2024-05-01,Netherlands,37693.68,4.82,Europe
+2024-05-01,Poland,14363.38,6.36,Europe
+2024-05-01,Portugal,4237.7,5.12,Europe
+2024-05-01,Singapore,6851.27,6.239999999999999,Asia
+2024-05-01,South Korea,28401.37,4.94,Asia
+2024-05-01,Spain,8399.07,4.98,Europe
+2024-05-01,Taiwan,10256.23,5.69,Asia
+2024-05-01,Thailand,7289.24,4.36,Asia
+2024-05-01,United Arab Emirates,3063.65,4.94,Middle East & Africa
+2024-05-01,United Kingdom,7100.47,7.190000000000001,Europe
+2024-06-01,Argentina,10113.77,6.85,Latin America & Caribbean
+2024-06-01,Bangladesh,3293.86,5.19,Asia
+2024-06-01,Brazil,14000.42,7.15,Latin America & Caribbean
+2024-06-01,Chile,7100.89,6.57,Latin America & Caribbean
+2024-06-01,China,17042.49,5.74,Asia
+2024-06-01,Colombia,952.55,6.25,Latin America & Caribbean
+2024-06-01,Croatia,6784.02,5.55,Europe
+2024-06-01,Dominican Republic,10812.45,5.31,Latin America & Caribbean
+2024-06-01,Egypt,14309.61,7.36,Middle East & Africa
+2024-06-01,Finland,3211.97,6.490000000000001,Europe
+2024-06-01,France,6630.36,6.38,Europe
+2024-06-01,Germany,17970.39,8.47,Europe
+2024-06-01,Greece,3701.67,6.06,Europe
+2024-06-01,India,28782.44,5.93,Asia
+2024-06-01,Indonesia,770.98,6.2,Asia
+2024-06-01,Italy,17597.3,6.19,Europe
+2024-06-01,Jamaica,473.02,5.81,Latin America & Caribbean
+2024-06-01,Japan,27862.38,6.15,Asia
+2024-06-01,Jordan,3953.9,4.25,Middle East & Africa
+2024-06-01,Kuwait,7573.65,5.35,Middle East & Africa
+2024-06-01,Lithuania,6937.52,5.75,Europe
+2024-06-01,Mexico,32.63,4.84,Latin America & Caribbean
+2024-06-01,Netherlands,34890.34,6.56,Europe
+2024-06-01,Panama,2374.88,8.04,Latin America & Caribbean
+2024-06-01,Philippines,3644.98,5.02,Asia
+2024-06-01,Poland,17300.83,6.67,Europe
+2024-06-01,Portugal,3742.82,5.22,Europe
+2024-06-01,Singapore,3370.61,5.960000000000001,Asia
+2024-06-01,South Korea,44575.31,6.45,Asia
+2024-06-01,Spain,17363.74,5.45,Europe
+2024-06-01,Taiwan,5923.25,4.84,Asia
+2024-06-01,Thailand,6810.59,7.65,Asia
+2024-06-01,United Kingdom,6397.67,5.96,Europe
+2024-07-01,Argentina,11310.17,6.88,Latin America & Caribbean
+2024-07-01,Brazil,3530.62,9.72,Latin America & Caribbean
+2024-07-01,Chile,10639.6,5.64,Latin America & Caribbean
+2024-07-01,China,29699.85,6.75,Asia
+2024-07-01,Colombia,1376.27,6.4,Latin America & Caribbean
+2024-07-01,Dominican Republic,3152.07,6.74,Latin America & Caribbean
+2024-07-01,Egypt,24296.98,7.08,Middle East & Africa
+2024-07-01,Finland,3432.47,9.07,Europe
+2024-07-01,France,14207.45,6.86,Europe
+2024-07-01,Germany,14261.71,9.09,Europe
+2024-07-01,Greece,1207.64,5.64,Europe
+2024-07-01,India,25112.65,5.82,Asia
+2024-07-01,Italy,3964.72,6.02,Europe
+2024-07-01,Jamaica,1405.7,6.11,Latin America & Caribbean
+2024-07-01,Japan,30453.23,6.31,Asia
+2024-07-01,Jordan,13536.94,5.76,Middle East & Africa
+2024-07-01,Lithuania,3333.57,5.650000000000001,Europe
+2024-07-01,Malaysia,7366.4,5.39,Asia
+2024-07-01,Malta,2336.15,5.64,Europe
+2024-07-01,Mauritania,516.51,6.64,Middle East & Africa
+2024-07-01,Netherlands,22460.89,6.160000000000001,Europe
+2024-07-01,Poland,16540.94,5.79,Europe
+2024-07-01,Portugal,6314.4,5.33,Europe
+2024-07-01,Senegal,516.51,6.64,Middle East & Africa
+2024-07-01,Singapore,3329.07,6.16,Asia
+2024-07-01,South Korea,24149.75,6.05,Asia
+2024-07-01,Spain,14712.0,6.25,Europe
+2024-07-01,Taiwan,12857.27,6.24,Asia
+2024-07-01,Thailand,14036.54,6.82,Asia
+2024-07-01,United Kingdom,3702.93,6.64,Europe
+2024-08-01,Argentina,4270.31,5.91,Latin America & Caribbean
+2024-08-01,Brazil,16736.97,4.93,Latin America & Caribbean
+2024-08-01,Chile,3694.86,8.47,Latin America & Caribbean
+2024-08-01,China,28149.53,4.55,Asia
+2024-08-01,Colombia,5160.18,5.47,Latin America & Caribbean
+2024-08-01,Croatia,3654.36,5.23,Europe
+2024-08-01,Dominican Republic,9624.55,4.62,Latin America & Caribbean
+2024-08-01,Egypt,14658.37,5.45,Middle East & Africa
+2024-08-01,France,8293.12,4.58,Europe
+2024-08-01,Germany,14167.44,8.44,Europe
+2024-08-01,Greece,1650.67,5.289999999999999,Europe
+2024-08-01,India,24876.13,5.18,Asia
+2024-08-01,Indonesia,1029.56,4.55,Asia
+2024-08-01,Italy,21123.73,4.98,Europe
+2024-08-01,Japan,30288.94,6.67,Asia
+2024-08-01,Jordan,3462.76,5.3,Middle East & Africa
+2024-08-01,Kuwait,3293.96,5.37,Middle East & Africa
+2024-08-01,Lithuania,3208.06,5.81,Europe
+2024-08-01,Malaysia,3693.75,8.39,Asia
+2024-08-01,Mexico,750.69,6.56,Latin America & Caribbean
+2024-08-01,Netherlands,37493.07,5.33,Europe
+2024-08-01,Panama,1945.39,5.8,Latin America & Caribbean
+2024-08-01,Poland,11025.88,4.89,Europe
+2024-08-01,Portugal,6187.7,4.5,Europe
+2024-08-01,Singapore,6791.05,5.33,Asia
+2024-08-01,South Korea,42727.72,5.86,Asia
+2024-08-01,Spain,20876.95,5.33,Europe
+2024-08-01,Taiwan,9827.51,6.56,Asia
+2024-08-01,Thailand,10917.21,4.85,Asia
+2024-08-01,United Kingdom,13890.98,7.67,Europe
+2024-09-01,Bangladesh,6327.77,7.19,Asia
+2024-09-01,Belgium,3372.43,5.32,Europe
+2024-09-01,Brazil,21786.91,5.29,Latin America & Caribbean
+2024-09-01,China,31621.02,6.09,Asia
+2024-09-01,Colombia,9766.36,5.35,Latin America & Caribbean
+2024-09-01,Dominican Republic,5242.11,6.46,Latin America & Caribbean
+2024-09-01,Egypt,10957.36,7.029999999999999,Middle East & Africa
+2024-09-01,France,24388.19,5.67,Europe
+2024-09-01,Germany,21633.49,9.06,Europe
+2024-09-01,India,31990.2,5.37,Asia
+2024-09-01,Italy,17217.3,5.98,Europe
+2024-09-01,Jamaica,3523.0,5.33,Latin America & Caribbean
+2024-09-01,Japan,32183.21,5.55,Asia
+2024-09-01,Jordan,7116.0,5.08,Middle East & Africa
+2024-09-01,Kuwait,3830.72,10.86,Middle East & Africa
+2024-09-01,Lithuania,6878.13,5.56,Europe
+2024-09-01,Netherlands,48864.21,5.759999999999999,Europe
+2024-09-01,Panama,2381.76,10.63,Latin America & Caribbean
+2024-09-01,Poland,14417.1,4.59,Europe
+2024-09-01,Portugal,6435.12,4.49,Europe
+2024-09-01,South Korea,25697.81,5.21,Asia
+2024-09-01,Spain,14106.89,5.7,Europe
+2024-09-01,Taiwan,9646.53,4.74,Asia
+2024-09-01,United Kingdom,3575.28,6.79,Europe
+2024-10-01,Bangladesh,10291.13,5.74,Asia
+2024-10-01,Belgium,3681.82,11.15,Europe
+2024-10-01,Brazil,13493.81,6.0,Latin America & Caribbean
+2024-10-01,China,11447.57,7.55,Asia
+2024-10-01,Colombia,5326.44,9.83,Latin America & Caribbean
+2024-10-01,Croatia,10186.42,7.09,Europe
+2024-10-01,Dominican Republic,9688.44,7.22,Latin America & Caribbean
+2024-10-01,Egypt,21571.21,5.6,Middle East & Africa
+2024-10-01,France,39630.24,6.81,Europe
+2024-10-01,Germany,14706.61,10.02,Europe
+2024-10-01,Greece,8047.88,5.6,Europe
+2024-10-01,India,27365.56,5.83,Asia
+2024-10-01,Indonesia,428.2,5.26,Asia
+2024-10-01,Italy,17527.31,6.81,Europe
+2024-10-01,Jamaica,1146.05,5.41,Latin America & Caribbean
+2024-10-01,Japan,30024.67,6.32,Asia
+2024-10-01,Kuwait,2336.77,6.11,Middle East & Africa
+2024-10-01,Lithuania,9982.61,5.9,Europe
+2024-10-01,Mexico,2550.32,5.46,Latin America & Caribbean
+2024-10-01,Netherlands,32220.69,5.94,Europe
+2024-10-01,Poland,10866.35,8.8,Europe
+2024-10-01,Portugal,3069.77,4.97,Europe
+2024-10-01,Singapore,3920.18,6.7,Asia
+2024-10-01,South Korea,21279.44,5.87,Asia
+2024-10-01,Spain,7020.58,6.22,Europe
+2024-10-01,Taiwan,9621.75,7.289999999999999,Asia
+2024-10-01,Thailand,10743.18,5.77,Asia
+2024-10-01,Turkiye,24105.55,6.549999999999999,Europe
+2024-10-01,United Kingdom,13834.65,7.49,Europe
+2024-11-01,Bangladesh,7108.43,4.790000000000001,Asia
+2024-11-01,Brazil,9836.6,5.95,Latin America & Caribbean
+2024-11-01,Chile,2434.29,5.32,Latin America & Caribbean
+2024-11-01,China,10113.21,5.1,Asia
+2024-11-01,Colombia,3242.52,5.780000000000001,Latin America & Caribbean
+2024-11-01,Dominican Republic,4825.55,9.68,Latin America & Caribbean
+2024-11-01,Egypt,21922.54,5.31,Middle East & Africa
+2024-11-01,El Salvador,1166.93,5.32,Latin America & Caribbean
+2024-11-01,France,23600.54,7.8,Europe
+2024-11-01,Germany,16296.26,9.45,Europe
+2024-11-01,Greece,14633.18,7.07,Europe
+2024-11-01,India,6774.41,5.909999999999999,Asia
+2024-11-01,Indonesia,3391.66,4.52,Asia
+2024-11-01,Italy,19321.92,5.8,Europe
+2024-11-01,Jamaica,776.34,4.54,Latin America & Caribbean
+2024-11-01,Japan,27724.91,6.839999999999999,Asia
+2024-11-01,Lithuania,3681.72,4.55,Europe
+2024-11-01,Malta,2294.56,5.34,Europe
+2024-11-01,Netherlands,29842.02,6.55,Europe
+2024-11-01,Panama,2518.05,4.55,Latin America & Caribbean
+2024-11-01,Poland,14010.63,5.36,Europe
+2024-11-01,Portugal,6385.74,5.0,Europe
+2024-11-01,Singapore,10739.01,5.51,Asia
+2024-11-01,South Korea,16211.43,6.03,Asia
+2024-11-01,Spain,10584.39,5.11,Europe
+2024-11-01,Taiwan,10101.93,5.13,Asia
+2024-11-01,Thailand,3559.25,11.31,Asia
+2024-11-01,Turkiye,47444.86,6.86,Europe
+2024-11-01,United Kingdom,45443.89,7.04,Europe
+2024-12-01,Bangladesh,6584.77,5.2,Asia
+2024-12-01,Brazil,5653.75,6.7,Latin America & Caribbean
+2024-12-01,Chile,6094.69,6.87,Latin America & Caribbean
+2024-12-01,China,7243.93,5.99,Asia
+2024-12-01,Colombia,1170.22,7.3,Latin America & Caribbean
+2024-12-01,Croatia,6240.64,6.420000000000001,Europe
+2024-12-01,Dominican Republic,9710.98,6.7,Latin America & Caribbean
+2024-12-01,Egypt,14127.36,6.8,Middle East & Africa
+2024-12-01,Finland,3654.95,7.05,Europe
+2024-12-01,France,42622.17,7.78,Europe
+2024-12-01,Germany,14423.56,12.020000000000001,Europe
+2024-12-01,Greece,10793.76,8.98,Europe
+2024-12-01,India,6975.03,6.57,Asia
+2024-12-01,Indonesia,1689.33,5.76,Asia
+2024-12-01,Italy,17687.81,8.42,Europe
+2024-12-01,Jamaica,326.86,5.68,Latin America & Caribbean
+2024-12-01,Japan,22934.35,6.730000000000001,Asia
+2024-12-01,Jordan,3694.51,4.28,Middle East & Africa
+2024-12-01,Lithuania,3390.61,7.3,Europe
+2024-12-01,Mexico,1986.1,5.68,Latin America & Caribbean
+2024-12-01,Netherlands,28273.78,6.83,Europe
+2024-12-01,Poland,10333.19,8.79,Europe
+2024-12-01,Portugal,3067.69,5.949999999999999,Europe
+2024-12-01,Singapore,1950.35,5.92,Asia
+2024-12-01,South Korea,10877.11,6.2,Asia
+2024-12-01,Spain,33165.77,8.3,Europe
+2024-12-01,Taiwan,6500.95,5.26,Asia
+2024-12-01,Thailand,3981.51,5.92,Asia
+2024-12-01,Turkiye,68550.24,7.48,Europe
+2024-12-01,United Kingdom,56998.05,7.38,Europe
+2025-01-01,Bangladesh,3395.15,13.7,Asia
+2025-01-01,Belgium,6837.19,6.659999999999999,Europe
+2025-01-01,Chile,3335.93,7.639999999999999,Latin America & Caribbean
+2025-01-01,Croatia,3278.73,7.15,Europe
+2025-01-01,Dominican Republic,4315.06,8.94,Latin America & Caribbean
+2025-01-01,Egypt,14376.81,8.67,Middle East & Africa
+2025-01-01,France,49610.33,7.4,Europe
+2025-01-01,Germany,9369.66,10.66,Europe
+2025-01-01,Greece,15031.73,7.49,Europe
+2025-01-01,India,10525.27,7.130000000000001,Asia
+2025-01-01,Italy,28341.45,7.8,Europe
+2025-01-01,Jamaica,1199.5,5.76,Latin America & Caribbean
+2025-01-01,Japan,3676.43,7.7,Asia
+2025-01-01,Jordan,3218.81,8.71,Middle East & Africa
+2025-01-01,Lithuania,6887.34,7.1,Europe
+2025-01-01,Netherlands,35404.33,8.67,Europe
+2025-01-01,Panama,2314.98,11.94,Latin America & Caribbean
+2025-01-01,Poland,25137.94,8.43,Europe
+2025-01-01,Portugal,10626.0,6.800000000000001,Europe
+2025-01-01,South Korea,11019.92,7.1,Asia
+2025-01-01,Spain,30299.97,8.99,Europe
+2025-01-01,Taiwan,2903.16,7.04,Asia
+2025-01-01,Turkiye,71263.57,8.43,Europe
+2025-01-01,United Kingdom,62503.28,8.48,Europe
+2025-02-01,Bangladesh,3500.49,7.16,Asia
+2025-02-01,Belgium,3541.5,12.62,Europe
+2025-02-01,Brazil,9494.44,7.17,Latin America & Caribbean
+2025-02-01,Colombia,2259.87,7.8100000000000005,Latin America & Caribbean
+2025-02-01,Croatia,6992.95,6.87,Europe
+2025-02-01,Dominican Republic,10739.96,9.17,Latin America & Caribbean
+2025-02-01,Egypt,13948.79,6.81,Middle East & Africa
+2025-02-01,Finland,3296.49,7.16,Europe
+2025-02-01,France,64433.75,8.22,Europe
+2025-02-01,Germany,13937.62,10.84,Europe
+2025-02-01,Greece,11131.36,6.9,Europe
+2025-02-01,India,6879.8,7.08,Asia
+2025-02-01,Italy,20748.07,9.18,Europe
+2025-02-01,Japan,6417.45,7.02,Asia
+2025-02-01,Jordan,6648.33,6.679999999999999,Middle East & Africa
+2025-02-01,Lithuania,3388.32,6.84,Europe
+2025-02-01,Netherlands,24793.52,8.58,Europe
+2025-02-01,Panama,3165.46,7.690000000000001,Latin America & Caribbean
+2025-02-01,Poland,13702.39,6.59,Europe
+2025-02-01,Portugal,3492.46,6.07,Europe
+2025-02-01,South Korea,10033.86,7.240000000000001,Asia
+2025-02-01,Spain,18017.81,7.59,Europe
+2025-02-01,Taiwan,3234.57,6.04,Asia
+2025-02-01,Thailand,3216.8,7.16,Asia
+2025-02-01,Turkiye,73436.23,8.53,Europe
+2025-02-01,United Kingdom,68675.1,8.54,Europe
+2025-03-01,Belgium,23611.88,9.88,Europe
+2025-03-01,Brazil,5084.44,6.999999999999999,Latin America & Caribbean
+2025-03-01,Chile,3365.46,6.91,Latin America & Caribbean
+2025-03-01,Colombia,3364.26,8.12,Latin America & Caribbean
+2025-03-01,Dominican Republic,7013.57,6.58,Latin America & Caribbean
+2025-03-01,Egypt,14232.66,8.59,Middle East & Africa
+2025-03-01,France,70290.44,9.02,Europe
+2025-03-01,Germany,21377.16,10.81,Europe
+2025-03-01,India,13566.49,6.95,Asia
+2025-03-01,Italy,31307.45,8.46,Europe
+2025-03-01,Japan,20018.86,7.3100000000000005,Asia
+2025-03-01,Jordan,10334.99,10.1,Middle East & Africa
+2025-03-01,Lithuania,6602.87,7.35,Europe
+2025-03-01,Malta,2849.22,7.049999999999999,Europe
+2025-03-01,Netherlands,56518.97,8.51,Europe
+2025-03-01,Panama,3618.4,7.59,Latin America & Caribbean
+2025-03-01,Poland,21291.8,7.66,Europe
+2025-03-01,Portugal,3579.32,7.09,Europe
+2025-03-01,South Korea,17255.34,8.13,Asia
+2025-03-01,Spain,51937.19,9.06,Europe
+2025-03-01,Taiwan,6132.19,7.49,Asia
+2025-03-01,Thailand,11311.67,7.04,Asia
+2025-03-01,Turkiye,10703.19,8.67,Europe
+2025-03-01,United Arab Emirates,3690.16,7.59,Middle East & Africa
+2025-03-01,United Kingdom,38489.12,8.68,Europe
+2025-04-01,Argentina,2129.47,6.44,Latin America & Caribbean
+2025-04-01,Bangladesh,7145.56,10.79,Asia
+2025-04-01,Belgium,10644.6,11.97,Europe
+2025-04-01,Brazil,3282.94,7.65,Latin America & Caribbean
+2025-04-01,Chile,3421.27,6.509999999999999,Latin America & Caribbean
+2025-04-01,Colombia,9752.66,7.54,Latin America & Caribbean
+2025-04-01,Croatia,6780.25,7.630000000000001,Europe
+2025-04-01,Dominican Republic,4932.81,6.6,Latin America & Caribbean
+2025-04-01,Egypt,17967.4,7.01,Middle East & Africa
+2025-04-01,Finland,3359.21,6.400000000000001,Europe
+2025-04-01,France,52502.71,7.95,Europe
+2025-04-01,Germany,28263.58,9.58,Europe
+2025-04-01,Greece,3639.04,11.56,Europe
+2025-04-01,India,10685.69,7.21,Asia
+2025-04-01,Italy,24212.39,8.04,Europe
+2025-04-01,Japan,21104.87,8.25,Asia
+2025-04-01,Jordan,3471.8,10.31,Middle East & Africa
+2025-04-01,Lithuania,10145.44,7.18,Europe
+2025-04-01,Mexico,3384.74,7.64,Latin America & Caribbean
+2025-04-01,Netherlands,56008.93,8.82,Europe
+2025-04-01,Panama,3070.31,6.37,Latin America & Caribbean
+2025-04-01,Poland,25452.46,7.79,Europe
+2025-04-01,Portugal,3491.37,6.54,Europe
+2025-04-01,Senegal,2659.82,8.17,Middle East & Africa
+2025-04-01,South Korea,39834.95,8.29,Asia
+2025-04-01,Spain,55822.61,7.5600000000000005,Europe
+2025-04-01,Taiwan,10236.3,7.74,Asia
+2025-04-01,Thailand,7271.55,7.48,Asia
+2025-04-01,Turkiye,3425.76,6.48,Europe
+2025-04-01,United Arab Emirates,3557.46,7.18,Middle East & Africa
+2025-04-01,United Kingdom,10462.16,8.35,Europe
+2025-05-01,Argentina,2284.73,5.72,Latin America & Caribbean
+2025-05-01,Bahrain,3649.8,10.68,Middle East & Africa
+2025-05-01,Bangladesh,3530.79,7.88,Asia
+2025-05-01,Belgium,13513.81,8.92,Europe
+2025-05-01,Brazil,3389.46,6.74,Latin America & Caribbean
+2025-05-01,Chile,4087.29,5.65,Latin America & Caribbean
+2025-05-01,Colombia,4150.81,6.0,Latin America & Caribbean
+2025-05-01,Croatia,3719.16,7.04,Europe
+2025-05-01,Dominican Republic,9095.41,6.35,Latin America & Caribbean
+2025-05-01,Egypt,28841.52,6.97,Middle East & Africa
+2025-05-01,Finland,6598.5,6.49,Europe
+2025-05-01,France,52020.72,6.460000000000001,Europe
+2025-05-01,Germany,29211.8,8.66,Europe
+2025-05-01,Greece,4156.69,9.85,Europe
+2025-05-01,India,14610.94,7.09,Asia
+2025-05-01,Italy,32046.36,8.99,Europe
+2025-05-01,Japan,25165.75,7.18,Asia
+2025-05-01,Kuwait,3707.24,5.62,Middle East & Africa
+2025-05-01,Lithuania,7073.93,6.01,Europe
+2025-05-01,Netherlands,78926.78,6.9,Europe
+2025-05-01,Panama,1438.49,6.57,Latin America & Caribbean
+2025-05-01,Poland,21482.26,6.22,Europe
+2025-05-01,Portugal,3498.55,5.65,Europe
+2025-05-01,Singapore,3641.28,6.74,Asia
+2025-05-01,South Korea,21207.24,6.77,Asia
+2025-05-01,Spain,15766.57,6.61,Europe
+2025-05-01,Taiwan,13278.34,6.84,Asia
+2025-05-01,Thailand,14380.98,7.32,Asia
+2025-05-01,Turkiye,3509.38,10.029999999999998,Europe
+2025-05-01,United Kingdom,7207.46,7.34,Europe
+2025-06-01,Argentina,10418.82,6.430000000000001,Latin America & Caribbean
+2025-06-01,Bahrain,7052.56,8.72,Middle East & Africa
+2025-06-01,Bangladesh,13697.5,6.42,Asia
+2025-06-01,Belgium,13644.77,9.36,Europe
+2025-06-01,Brazil,4793.53,5.69,Latin America & Caribbean
+2025-06-01,Chile,10323.61,6.2,Latin America & Caribbean
+2025-06-01,Colombia,3131.16,6.14,Latin America & Caribbean
+2025-06-01,Croatia,3666.31,7.5,Europe
+2025-06-01,Dominican Republic,7695.16,7.08,Latin America & Caribbean
+2025-06-01,Egypt,25620.1,7.08,Middle East & Africa
+2025-06-01,El Salvador,3559.32,5.56,Latin America & Caribbean
+2025-06-01,Finland,6468.6,7.070000000000001,Europe
+2025-06-01,France,27282.17,6.960000000000001,Europe
+2025-06-01,Germany,45727.18,8.9,Europe
+2025-06-01,Greece,10363.18,9.09,Europe
+2025-06-01,India,14047.01,6.71,Asia
+2025-06-01,Italy,42300.13,7.34,Europe
+2025-06-01,Japan,17429.71,7.15,Asia
+2025-06-01,Kuwait,4084.61,5.65,Middle East & Africa
+2025-06-01,Lithuania,3254.49,6.81,Europe
+2025-06-01,Malta,3721.58,6.07,Europe
+2025-06-01,Netherlands,62077.34,7.36,Europe
+2025-06-01,Panama,1974.82,6.8,Latin America & Caribbean
+2025-06-01,Poland,10808.11,6.39,Europe
+2025-06-01,Portugal,6649.2,5.96,Europe
+2025-06-01,South Korea,21571.76,6.830000000000001,Asia
+2025-06-01,Spain,5262.87,7.85,Europe
+2025-06-01,Taiwan,8812.7,7.629999999999999,Asia
+2025-06-01,Turkiye,3272.18,10.22,Europe
+2025-06-01,United Kingdom,7221.74,8.76,Europe
+2025-07-01,Argentina,10535.46,6.84,Latin America & Caribbean
+2025-07-01,Bahrain,3253.97,10.85,Middle East & Africa
+2025-07-01,Bangladesh,6940.12,7.33,Asia
+2025-07-01,Belgium,9737.73,7.659999999999999,Europe
+2025-07-01,Brazil,11770.81,6.46,Latin America & Caribbean
+2025-07-01,Chile,6793.76,6.73,Latin America & Caribbean
+2025-07-01,Colombia,3862.17,6.099999999999999,Latin America & Caribbean
+2025-07-01,Croatia,6239.82,7.150000000000001,Europe
+2025-07-01,Dominican Republic,6110.31,8.39,Latin America & Caribbean
+2025-07-01,Egypt,61006.82,7.05,Middle East & Africa
+2025-07-01,Finland,3617.94,6.87,Europe
+2025-07-01,France,10987.42,5.88,Europe
+2025-07-01,Germany,35514.94,9.33,Europe
+2025-07-01,Greece,11549.5,8.33,Europe
+2025-07-01,India,14519.16,6.8,Asia
+2025-07-01,Italy,24575.67,6.78,Europe
+2025-07-01,Jamaica,272.96,6.77,Latin America & Caribbean
+2025-07-01,Japan,17255.67,7.58,Asia
+2025-07-01,Lithuania,10730.78,8.49,Europe
+2025-07-01,Mexico,1500.57,5.5,Latin America & Caribbean
+2025-07-01,Netherlands,53830.07,7.25,Europe
+2025-07-01,Panama,1367.17,7.39,Latin America & Caribbean
+2025-07-01,Philippines,6869.41,8.58,Asia
+2025-07-01,Poland,21201.48,7.14,Europe
+2025-07-01,Portugal,3279.05,6.86,Europe
+2025-07-01,Senegal,2429.13,6.45,Middle East & Africa
+2025-07-01,South Korea,19476.57,8.01,Asia
+2025-07-01,Spain,39043.86,6.83,Europe
+2025-07-01,Taiwan,16901.67,6.28,Asia
+2025-07-01,Thailand,8289.35,7.940000000000001,Asia
+2025-07-01,Turkiye,3619.86,5.65,Europe
+2025-07-01,United Kingdom,3614.86,5.83,Europe
+2025-08-01,Bahrain,3583.36,12.51,Middle East & Africa
+2025-08-01,Bangladesh,3553.09,5.42,Asia
+2025-08-01,Belgium,17285.65,7.660000000000001,Europe
+2025-08-01,Brazil,13559.58,7.790000000000001,Latin America & Caribbean
+2025-08-01,Colombia,993.72,6.57,Latin America & Caribbean
+2025-08-01,Dominican Republic,10545.87,6.63,Latin America & Caribbean
+2025-08-01,Egypt,60882.18,7.81,Middle East & Africa
+2025-08-01,France,30288.42,7.38,Europe
+2025-08-01,Germany,35236.2,9.68,Europe
+2025-08-01,Greece,3514.23,7.56,Europe
+2025-08-01,India,14431.49,6.47,Asia
+2025-08-01,Italy,38640.73,6.83,Europe
+2025-08-01,Japan,14150.31,7.52,Asia
+2025-08-01,Jordan,3520.59,10.37,Middle East & Africa
+2025-08-01,Lithuania,3499.09,6.0,Europe
+2025-08-01,Mexico,3231.24,6.19,Latin America & Caribbean
+2025-08-01,Netherlands,70762.03,6.95,Europe
+2025-08-01,Panama,3027.66,7.17,Latin America & Caribbean
+2025-08-01,Poland,18397.02,5.82,Europe
+2025-08-01,Portugal,10871.26,6.3,Europe
+2025-08-01,Senegal,2210.7,5.96,Middle East & Africa
+2025-08-01,Singapore,3041.9,7.169999999999999,Asia
+2025-08-01,South Korea,30014.48,6.53,Asia
+2025-08-01,Spain,34633.52,6.44,Europe
+2025-08-01,Taiwan,13824.0,7.61,Asia
+2025-08-01,Thailand,3859.63,5.51,Asia
+2025-08-01,Turkiye,3469.86,6.170000000000001,Europe
+2025-09-01,Bangladesh,13236.08,5.83,Asia
+2025-09-01,Belgium,27746.06,7.55,Europe
+2025-09-01,Brazil,10168.27,8.59,Latin America & Caribbean
+2025-09-01,Chile,3258.97,6.93,Latin America & Caribbean
+2025-09-01,China,545.85,5.62,Asia
+2025-09-01,Colombia,7323.43,5.37,Latin America & Caribbean
+2025-09-01,Croatia,3704.2,5.97,Europe
+2025-09-01,Dominican Republic,7010.23,6.0,Latin America & Caribbean
+2025-09-01,Egypt,53614.3,6.85,Middle East & Africa
+2025-09-01,Finland,7328.65,6.14,Europe
+2025-09-01,France,47403.07,6.83,Europe
+2025-09-01,Germany,28306.82,7.84,Europe
+2025-09-01,Greece,6821.77,6.039999999999999,Europe
+2025-09-01,India,18793.59,6.4,Asia
+2025-09-01,Italy,21220.12,7.090000000000001,Europe
+2025-09-01,Japan,21618.32,6.83,Asia
+2025-09-01,Lithuania,7339.24,5.79,Europe
+2025-09-01,Netherlands,68527.58,7.59,Europe
+2025-09-01,Poland,10928.95,7.010000000000001,Europe
+2025-09-01,Portugal,10822.44,5.52,Europe
+2025-09-01,South Korea,14147.84,5.9,Asia
+2025-09-01,Spain,28341.28,5.8,Europe
+2025-09-01,Taiwan,17347.68,6.6,Asia
+2025-09-01,United Arab Emirates,2144.94,6.03,Middle East & Africa
+2025-09-01,United Kingdom,13947.0,8.03,Europe
+2025-10-01,Bangladesh,3453.28,6.84,Asia
+2025-10-01,Belgium,35504.01,8.52,Europe
+2025-10-01,Brazil,6898.08,6.38,Latin America & Caribbean
+2025-10-01,Croatia,5742.35,5.739999999999999,Europe
+2025-10-01,Dominican Republic,7352.94,7.81,Latin America & Caribbean
+2025-10-01,Egypt,36253.23,6.64,Middle East & Africa
+2025-10-01,El Salvador,3389.3,6.9,Latin America & Caribbean
+2025-10-01,France,51899.43,7.550000000000001,Europe
+2025-10-01,Germany,31236.18,7.46,Europe
+2025-10-01,Greece,11010.48,5.88,Europe
+2025-10-01,India,10669.63,6.19,Asia
+2025-10-01,Italy,25039.22,7.339999999999999,Europe
+2025-10-01,Japan,34180.14,6.39,Asia
+2025-10-01,Jordan,3608.86,10.07,Middle East & Africa
+2025-10-01,Lithuania,10354.06,11.63,Europe
+2025-10-01,Netherlands,51930.86,6.59,Europe
+2025-10-01,Panama,3674.28,10.07,Latin America & Caribbean
+2025-10-01,Poland,24465.32,7.51,Europe
+2025-10-01,Portugal,3499.14,5.26,Europe
+2025-10-01,Senegal,2088.93,7.41,Middle East & Africa
+2025-10-01,Singapore,1112.16,6.36,Asia
+2025-10-01,South Korea,26650.92,6.04,Asia
+2025-10-01,Spain,39655.43,6.820000000000001,Europe
+2025-10-01,Taiwan,9065.48,5.93,Asia
+2025-10-01,Thailand,7297.1,5.299999999999999,Asia
+2025-10-01,Turkiye,24919.97,6.94,Europe
+2025-10-01,United Kingdom,32428.28,7.2,Europe
+2025-11-01,Belgium,17877.15,9.6,Europe
+2025-11-01,Brazil,13249.61,6.45,Latin America & Caribbean
+2025-11-01,Chile,3330.43,6.4,Latin America & Caribbean
+2025-11-01,Colombia,1564.55,6.51,Latin America & Caribbean
+2025-11-01,Croatia,6940.71,6.700000000000001,Europe
+2025-11-01,Dominican Republic,7398.07,9.14,Latin America & Caribbean
+2025-11-01,Egypt,61445.83,6.86,Middle East & Africa
+2025-11-01,Finland,3564.87,6.52,Europe
+2025-11-01,France,37975.43,7.51,Europe
+2025-11-01,Germany,31852.15,7.55,Europe
+2025-11-01,Greece,10540.09,8.81,Europe
+2025-11-01,India,14345.54,6.73,Asia
+2025-11-01,Italy,24924.53,7.77,Europe
+2025-11-01,Jamaica,2033.2,6.51,Latin America & Caribbean
+2025-11-01,Japan,28246.91,7.22,Asia
+2025-11-01,Lithuania,6852.99,6.44,Europe
+2025-11-01,Mexico,2732.87,8.82,Latin America & Caribbean
+2025-11-01,Netherlands,43564.07,8.32,Europe
+2025-11-01,Philippines,3605.04,6.51,Asia
+2025-11-01,Poland,14827.85,6.52,Europe
+2025-11-01,Portugal,3504.07,5.88,Europe
+2025-11-01,South Korea,17635.5,6.96,Asia
+2025-11-01,Spain,22003.64,6.970000000000001,Europe
+2025-11-01,Taiwan,11368.13,6.95,Asia
+2025-11-01,Thailand,3680.68,5.84,Asia
+2025-11-01,Turkiye,69615.71,7.68,Europe
+2025-11-01,United Kingdom,60300.81,7.46,Europe
+2025-12-01,Bahamas,322.55,9.96,Latin America & Caribbean
+2025-12-01,Belgium,17663.43,10.22,Europe
+2025-12-01,Brazil,6415.73,9.03,Latin America & Caribbean
+2025-12-01,Chile,3451.09,7.719999999999999,Latin America & Caribbean
+2025-12-01,Colombia,3485.79,7.06,Latin America & Caribbean
+2025-12-01,Croatia,10704.26,7.59,Europe
+2025-12-01,Dominican Republic,7276.44,9.17,Latin America & Caribbean
+2025-12-01,Egypt,47124.66,7.63,Middle East & Africa
+2025-12-01,France,38360.34,8.41,Europe
+2025-12-01,Germany,45804.23,9.02,Europe
+2025-12-01,Greece,11981.73,7.7299999999999995,Europe
+2025-12-01,India,10828.06,7.58,Asia
+2025-12-01,Italy,39156.43,9.11,Europe
+2025-12-01,Japan,13658.86,7.53,Asia
+2025-12-01,Lithuania,3688.61,8.01,Europe
+2025-12-01,Netherlands,43494.0,8.06,Europe
+2025-12-01,Poland,21746.58,7.17,Europe
+2025-12-01,Portugal,3507.7,7.09,Europe
+2025-12-01,Senegal,1392.36,7.93,Middle East & Africa
+2025-12-01,South Korea,21612.72,8.22,Asia
+2025-12-01,Spain,32331.77,7.81,Europe
+2025-12-01,Taiwan,14685.08,7.91,Asia
+2025-12-01,Thailand,7401.33,7.119999999999999,Asia
+2025-12-01,Turkiye,95685.23,8.27,Europe
+2025-12-01,United Kingdom,67364.15,7.87,Europe
+2026-01-01,Bahamas,519.73,9.51,Latin America & Caribbean
+2026-01-01,Belgium,21153.01,9.39,Europe
+2026-01-01,Brazil,3290.32,8.52,Latin America & Caribbean
+2026-01-01,Canada,3477.4,10.19,Other
+2026-01-01,Colombia,3650.53,8.73,Latin America & Caribbean
+2026-01-01,Croatia,9908.23,7.65,Europe
+2026-01-01,Dominican Republic,4732.93,8.3,Latin America & Caribbean
+2026-01-01,Egypt,35728.61,7.94,Middle East & Africa
+2026-01-01,France,45260.75,8.1,Europe
+2026-01-01,Germany,23984.48,8.76,Europe
+2026-01-01,Greece,11678.53,7.880000000000001,Europe
+2026-01-01,India,6866.88,8.52,Asia
+2026-01-01,Italy,35344.4,8.41,Europe
+2026-01-01,Jamaica,72.38,10.85,Latin America & Caribbean
+2026-01-01,Japan,3269.32,8.21,Asia
+2026-01-01,Jordan,6960.52,7.75,Middle East & Africa
+2026-01-01,Lithuania,7861.05,8.24,Europe
+2026-01-01,Netherlands,39137.45,8.29,Europe
+2026-01-01,Panama,3341.82,9.03,Latin America & Caribbean
+2026-01-01,Poland,23309.04,7.79,Europe
+2026-01-01,Portugal,3212.13,8.04,Europe
+2026-01-01,Senegal,1774.78,9.04,Middle East & Africa
+2026-01-01,South Korea,6867.74,8.5,Asia
+2026-01-01,Spain,50155.19,8.05,Europe
+2026-01-01,Taiwan,14239.77,8.35,Asia
+2026-01-01,Turkiye,80985.37,8.77,Europe
+2026-01-01,United Kingdom,92296.89,8.37,Europe
+2026-02-01,Bahamas,394.17,8.06,Latin America & Caribbean
+2026-02-01,Bangladesh,6774.86,12.15,Asia
+2026-02-01,Belgium,24867.01,12.57,Europe
+2026-02-01,Brazil,3047.1,13.09,Latin America & Caribbean
+2026-02-01,Chile,3326.9,13.52,Latin America & Caribbean
+2026-02-01,Colombia,963.57,6.86,Latin America & Caribbean
+2026-02-01,Croatia,6831.49,11.52,Europe
+2026-02-01,Dominican Republic,6308.8,11.74,Latin America & Caribbean
+2026-02-01,Egypt,46415.06,11.19,Middle East & Africa
+2026-02-01,France,32701.05,11.12,Europe
+2026-02-01,Germany,35465.48,11.6,Europe
+2026-02-01,Greece,14177.7,10.43,Europe
+2026-02-01,India,14432.14,10.61,Asia
+2026-02-01,Indonesia,539.08,10.76,Asia
+2026-02-01,Italy,21813.66,11.11,Europe
+2026-02-01,Jamaica,3605.52,10.46,Latin America & Caribbean
+2026-02-01,Japan,6912.27,11.22,Asia
+2026-02-01,Lithuania,7288.94,11.42,Europe
+2026-02-01,Netherlands,56797.5,9.71,Europe
+2026-02-01,Panama,2706.71,12.22,Latin America & Caribbean
+2026-02-01,Poland,23459.35,10.1,Europe
+2026-02-01,Portugal,7073.37,12.23,Europe
+2026-02-01,South Korea,7417.34,11.69,Asia
+2026-02-01,Spain,29732.65,10.47,Europe
+2026-02-01,Taiwan,28331.46,9.75,Asia
+2026-02-01,Thailand,7402.19,11.3,Asia
+2026-02-01,Turkiye,34276.8,11.5,Europe
+2026-02-01,United Kingdom,60431.63,10.74,Europe
+2026-03-01,Bahamas,511.26,10.71,Latin America & Caribbean
+2026-03-01,Bangladesh,13460.51,7.26,Asia
+2026-03-01,Belgium,15819.18,9.8,Europe
+2026-03-01,Brazil,8447.9,6.44,Latin America & Caribbean
+2026-03-01,Colombia,3182.49,7.05,Latin America & Caribbean
+2026-03-01,Croatia,3057.18,6.55,Europe
+2026-03-01,Dominican Republic,6836.67,5.5,Latin America & Caribbean
+2026-03-01,Egypt,53282.75,7.42,Middle East & Africa
+2026-03-01,Finland,3642.99,6.3500000000000005,Europe
+2026-03-01,France,61535.32,7.62,Europe
+2026-03-01,Germany,38575.14,7.56,Europe
+2026-03-01,Greece,9777.33,5.77,Europe
+2026-03-01,India,17967.45,6.69,Asia
+2026-03-01,Indonesia,1781.01,5.97,Asia
+2026-03-01,Italy,50415.92,8.01,Europe
+2026-03-01,Jamaica,1058.49,7.22,Latin America & Caribbean
+2026-03-01,Japan,24681.53,6.89,Asia
+2026-03-01,Lithuania,3537.19,8.77,Europe
+2026-03-01,Mexico,3031.86,8.4,Latin America & Caribbean
+2026-03-01,Netherlands,57968.71,6.81,Europe
+2026-03-01,Pakistan,3517.46,6.51,Asia
+2026-03-01,Poland,14663.13,6.9,Europe
+2026-03-01,Portugal,7573.4,8.77,Europe
+2026-03-01,Senegal,1303.53,5.9,Middle East & Africa
+2026-03-01,Singapore,2236.94,6.07,Asia
+2026-03-01,South Korea,37805.99,7.85,Asia
+2026-03-01,Spain,50569.15,6.39,Europe
+2026-03-01,Taiwan,21832.9,8.04,Asia
+2026-03-01,Thailand,20286.61,5.69,Asia
+2026-03-01,Turkiye,12815.56,5.87,Europe
+2026-03-01,United Kingdom,21798.5,9.34,Europe
+2026-04-01,Argentina,2043.95,5.65,Latin America & Caribbean
+2026-04-01,Bahamas,759.46,7.83,Latin America & Caribbean
+2026-04-01,Bangladesh,7247.57,7.12,Asia
+2026-04-01,Belgium,20525.1,9.19,Europe
+2026-04-01,Brazil,1463.18,5.65,Latin America & Caribbean
+2026-04-01,Chile,6402.56,6.09,Latin America & Caribbean
+2026-04-01,Colombia,3354.66,6.669999999999999,Latin America & Caribbean
+2026-04-01,Croatia,6959.42,6.24,Europe
+2026-04-01,Dominican Republic,5476.48,6.16,Latin America & Caribbean
+2026-04-01,Egypt,56953.6,7.5,Middle East & Africa
+2026-04-01,Finland,3496.01,9.56,Europe
+2026-04-01,France,46540.92,8.78,Europe
+2026-04-01,Germany,38781.88,8.93,Europe
+2026-04-01,Greece,3879.5,6.47,Europe
+2026-04-01,India,39919.0,8.01,Asia
+2026-04-01,Indonesia,282.14,5.13,Asia
+2026-04-01,Italy,52278.03,7.53,Europe
+2026-04-01,Jamaica,258.36,6.63,Latin America & Caribbean
+2026-04-01,Japan,25384.42,6.66,Asia
+2026-04-01,Malta,2376.12,6.21,Europe
+2026-04-01,Netherlands,54060.62,7.83,Europe
+2026-04-01,Panama,3406.8,6.67,Latin America & Caribbean
+2026-04-01,Poland,22609.04,7.500000000000001,Europe
+2026-04-01,Portugal,6762.47,6.700000000000001,Europe
+2026-04-01,Senegal,918.32,6.59,Middle East & Africa
+2026-04-01,Singapore,7363.09,6.38,Asia
+2026-04-01,South Korea,24456.4,6.450000000000001,Asia
+2026-04-01,Spain,21726.67,8.28,Europe
+2026-04-01,Taiwan,35564.6,7.78,Asia
+2026-04-01,Thailand,22888.64,7.330000000000001,Asia
+2026-04-01,Turkiye,7296.19,12.27,Europe
+2026-04-01,United Kingdom,6380.34,8.07,Europe
+2026-05-01,Argentina,2096.79,13.5,Latin America & Caribbean
+2026-05-01,Bahamas,1052.81,7.0,Latin America & Caribbean
+2026-05-01,Bangladesh,9657.4,5.37,Asia
+2026-05-01,Belgium,3545.49,7.72,Europe
+2026-05-01,Brazil,3675.88,10.33,Latin America & Caribbean
+2026-05-01,Chile,3681.76,5.58,Latin America & Caribbean
+2026-05-01,Colombia,2852.05,15.63,Latin America & Caribbean
+2026-05-01,Croatia,3529.99,6.08,Europe
+2026-05-01,Dominican Republic,10057.93,9.16,Latin America & Caribbean
+2026-05-01,Egypt,36167.57,6.46,Middle East & Africa
+2026-05-01,France,18143.72,9.11,Europe
+2026-05-01,Germany,31879.94,8.82,Europe
+2026-05-01,Greece,6820.29,5.490000000000001,Europe
+2026-05-01,India,29818.48,6.97,Asia
+2026-05-01,Indonesia,4252.34,8.05,Asia
+2026-05-01,Italy,46715.4,8.57,Europe
+2026-05-01,Jamaica,519.2,11.27,Latin America & Caribbean
+2026-05-01,Japan,42530.6,6.3500000000000005,Asia
+2026-05-01,Lithuania,7311.63,9.56,Europe
+2026-05-01,Netherlands,63634.76,6.43,Europe
+2026-05-01,Panama,3001.92,6.58,Latin America & Caribbean
+2026-05-01,Poland,23801.14,7.640000000000001,Europe
+2026-05-01,Portugal,6935.58,6.07,Europe
+2026-05-01,Singapore,10245.21,6.26,Asia
+2026-05-01,South Korea,49533.28,7.6,Asia
+2026-05-01,Spain,8642.82,7.24,Europe
+2026-05-01,Taiwan,34769.51,8.16,Asia
+2026-05-01,Thailand,26760.27,6.85,Asia
+2026-05-01,Turkiye,3803.94,5.59,Europe
+2026-05-01,United Kingdom,7240.35,14.33,Europe
+2026-06-01,Argentina,8677.57,6.22,Latin America & Caribbean
+2026-06-01,Bahamas,1806.46,8.33,Latin America & Caribbean
+2026-06-01,Bangladesh,13084.93,7.36,Asia
+2026-06-01,Belgium,3671.49,11.22,Europe
+2026-06-01,Brazil,10195.33,7.14,Latin America & Caribbean
+2026-06-01,Chile,3664.98,6.11,Latin America & Caribbean
+2026-06-01,China,4575.58,7.840000000000001,Asia
+2026-06-01,Colombia,316.99,5.58,Latin America & Caribbean
+2026-06-01,Croatia,9341.69,5.59,Europe
+2026-06-01,Dominican Republic,7212.85,6.15,Latin America & Caribbean
+2026-06-01,Egypt,86047.1,7.7700000000000005,Middle East & Africa
+2026-06-01,El Salvador,2628.07,6.63,Latin America & Caribbean
+2026-06-01,Finland,3296.51,6.62,Europe
+2026-06-01,France,10868.5,9.28,Europe
+2026-06-01,Germany,21456.1,9.23,Europe
+2026-06-01,Greece,7993.57,6.31,Europe
+2026-06-01,India,46248.71,6.870000000000001,Asia
+2026-06-01,Italy,51627.17,7.44,Europe
+2026-06-01,Jamaica,4384.47,5.81,Latin America & Caribbean
+2026-06-01,Japan,28827.06,7.28,Asia
+2026-06-01,Lithuania,3707.06,15.81,Europe
+2026-06-01,Malta,2368.5,5.9,Europe
+2026-06-01,Mexico,2872.7,8.47,Latin America & Caribbean
+2026-06-01,Netherlands,33736.35,8.88,Europe
+2026-06-01,Pakistan,3696.27,5.44,Asia
+2026-06-01,Panama,3404.46,5.329999999999999,Latin America & Caribbean
+2026-06-01,Philippines,437.21,6.63,Asia
+2026-06-01,Poland,21100.36,7.68,Europe
+2026-06-01,Senegal,2075.26,6.09,Middle East & Africa
+2026-06-01,Singapore,11911.47,9.61,Asia
+2026-06-01,South Korea,46922.37,7.18,Asia
+2026-06-01,Spain,12757.5,6.83,Europe
+2026-06-01,Taiwan,28304.78,6.71,Asia
+2026-06-01,Thailand,17888.97,8.08,Asia
+2026-06-01,United Kingdom,3840.47,12.28,Europe
+2026-07-01,Argentina,2154.62,6.18,Latin America & Caribbean
+2026-07-01,Bahamas,1187.17,8.45,Latin America & Caribbean
+2026-07-01,Bangladesh,6855.48,7.57,Asia
+2026-07-01,Brazil,11234.24,9.21,Latin America & Caribbean
+2026-07-01,Chile,7742.15,6.32,Latin America & Caribbean
+2026-07-01,China,4555.27,7.260000000000001,Asia
+2026-07-01,Colombia,6895.27,6.91,Latin America & Caribbean
+2026-07-01,Croatia,3696.03,6.19,Europe
+2026-07-01,Dominican Republic,8151.38,9.23,Latin America & Caribbean
+2026-07-01,Egypt,75557.59,7.9,Middle East & Africa
+2026-07-01,El Salvador,1110.96,7.37,Latin America & Caribbean
+2026-07-01,France,16382.33,8.07,Europe
+2026-07-01,Germany,20597.01,10.56,Europe
+2026-07-01,Greece,5986.49,6.589999999999999,Europe
+2026-07-01,India,46843.78,7.2700000000000005,Asia
+2026-07-01,Indonesia,543.16,6.82,Asia
+2026-07-01,Italy,44656.96,6.98,Europe
+2026-07-01,Japan,46886.19,7.429999999999999,Asia
+2026-07-01,Jordan,3479.85,8.3,Middle East & Africa
+2026-07-01,Lithuania,6849.8,9.79,Europe
+2026-07-01,Malta,2116.61,6.86,Europe
+2026-07-01,Netherlands,51124.21,8.56,Europe
+2026-07-01,Poland,15418.73,6.26,Europe
+2026-07-01,Portugal,3465.14,7.37,Europe
+2026-07-01,Senegal,1967.32,7.36,Middle East & Africa
+2026-07-01,Singapore,19458.67,10.7,Asia
+2026-07-01,South Korea,27301.82,7.19,Asia
+2026-07-01,Spain,23682.13,7.9399999999999995,Europe
+2026-07-01,Taiwan,27612.47,9.25,Asia
+2026-07-01,Thailand,17977.14,8.61,Asia
+2026-07-01,United Kingdom,7100.25,6.29,Europe
+2026-08-01,Bahamas,1395.71,7.72,Latin America & Caribbean
+2026-08-01,Bangladesh,3709.77,5.24,Asia
+2026-08-01,Belgium,10680.39,12.639999999999999,Europe
+2026-08-01,Brazil,3627.61,8.58,Latin America & Caribbean
+2026-08-01,Chile,7121.99,6.23,Latin America & Caribbean
+2026-08-01,China,3342.77,6.24,Asia
+2026-08-01,Colombia,650.13,5.67,Latin America & Caribbean
+2026-08-01,Dominican Republic,10814.8,5.66,Latin America & Caribbean
+2026-08-01,Egypt,55902.81,7.89,Middle East & Africa
+2026-08-01,El Salvador,2647.34,6.2700000000000005,Latin America & Caribbean
+2026-08-01,Finland,3055.77,10.81,Europe
+2026-08-01,France,36460.16,9.69,Europe
+2026-08-01,Germany,35476.64,9.03,Europe
+2026-08-01,Greece,10198.67,6.03,Europe
+2026-08-01,Honduras,454.21,6.24,Latin America & Caribbean
+2026-08-01,India,21816.15,6.36,Asia
+2026-08-01,Indonesia,1073.99,5.79,Asia
+2026-08-01,Italy,49100.36,8.33,Europe
+2026-08-01,Japan,32848.38,5.98,Asia
+2026-08-01,Malta,534.8,6.63,Europe
+2026-08-01,Mexico,3046.61,8.14,Latin America & Caribbean
+2026-08-01,Netherlands,53613.27,7.91,Europe
+2026-08-01,Panama,879.43,5.96,Latin America & Caribbean
+2026-08-01,Poland,24533.02,7.4799999999999995,Europe
+2026-08-01,Portugal,7117.53,6.25,Europe
+2026-08-01,Singapore,11308.18,6.02,Asia
+2026-08-01,South Korea,34728.72,6.41,Asia
+2026-08-01,Spain,33181.61,7.63,Europe
+2026-08-01,Taiwan,27963.18,8.21,Asia
+2026-08-01,Thailand,21863.18,5.64,Asia
+2026-08-01,United Kingdom,5346.6,6.79,Europe
+2026-09-01,Bahamas,1206.77,9.1,Latin America & Caribbean
+2026-09-01,Bangladesh,9849.72,7.03,Asia
+2026-09-01,Brazil,7564.42,8.91,Latin America & Caribbean
+2026-09-01,China,3637.77,6.279999999999999,Asia
+2026-09-01,Colombia,5170.66,9.17,Latin America & Caribbean
+2026-09-01,Croatia,3542.02,8.77,Europe
+2026-09-01,Dominican Republic,11011.3,9.95,Latin America & Caribbean
+2026-09-01,Egypt,49744.78,6.71,Middle East & Africa
+2026-09-01,France,49169.87,10.710000000000003,Europe
+2026-09-01,Germany,22139.7,16.37,Europe
+2026-09-01,Greece,4265.39,6.88,Europe
+2026-09-01,India,32712.75,6.07,Asia
+2026-09-01,Indonesia,988.18,7.47,Asia
+2026-09-01,Italy,37484.12,9.81,Europe
+2026-09-01,Jamaica,1371.35,5.25,Latin America & Caribbean
+2026-09-01,Japan,24904.41,7.37,Asia
+2026-09-01,Lithuania,3469.24,6.45,Europe
+2026-09-01,Malta,2063.57,6.48,Europe
+2026-09-01,Netherlands,80443.12,8.4,Europe
+2026-09-01,Panama,3121.83,5.89,Latin America & Caribbean
+2026-09-01,Poland,10651.94,11.14,Europe
+2026-09-01,Portugal,10026.37,6.11,Europe
+2026-09-01,Senegal,2898.77,6.0,Middle East & Africa
+2026-09-01,Singapore,21270.69,9.06,Asia
+2026-09-01,South Korea,22331.92,8.28,Asia
+2026-09-01,Spain,55659.89,8.86,Europe
+2026-09-01,Taiwan,14559.6,10.53,Asia
+2026-09-01,Thailand,25687.78,8.62,Asia
+2026-09-01,United Kingdom,13917.22,6.3,Europe
+2026-09-01,Vietnam,1558.37,6.23,Asia
